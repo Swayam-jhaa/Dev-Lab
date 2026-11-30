@@ -1,0 +1,115 @@
+{
+  "date": "2026-11-30",
+  "threat_level": "HIGH",
+  "yesterday_threat_level": "HIGH",
+  "executive_summary": "The cybersecurity landscape remains at a HIGH threat level, characterized by persistent exploitation of critical infrastructure and web application vulnerabilities. Organizations must prioritize patching for Vates Xen Orchestra (CVE-2026-133469) and Drupal Core (CVE-2026-136716), both of which exhibit high EPSS scores and active exploitation potential. The chaining of multiple vulnerabilities in OSGeo GeoServer continues to pose a significant risk to geospatial data integrity and server-side execution, necessitating strict adherence to CISA BOD 26-04 for risk-based remediation and forensic triage.",
+  "key_takeaways": [
+    "Critical authentication bypass in Vates Xen Orchestra (CVE-2026-133469) requires immediate patching due to its high EPSS score of 0.333.",
+    "OSGeo GeoServer remains a high-risk target; administrators must address the multi-CVE chain to prevent unauthenticated remote code execution.",
+    "New AI safety research, specifically Iris Cyber Probe, demonstrates a shift toward low-latency, activation-based monitoring for LLM misuse detection.",
+    "Developer tooling is trending toward specialized AI-assisted game development and bare-metal LLM inference, as seen in the rapid adoption of opengame and llm.asm.",
+    "Industry discourse highlights growing frustration with opaque platform governance, specifically regarding developer account suspensions and AI model behavior constraints."
+  ],
+  "cves": [
+    {
+      "id": "CVE-2026-133469",
+      "vendor": "Vates",
+      "product": "Xen Orchestra",
+      "title": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.33324,
+      "epss_percentile": 0.9876,
+      "is_new_today": false,
+      "description": "Unauthenticated attacker can bypass authentication and perform administrative actions via a crafted token containing an empty JSON object.",
+      "remediation": "Update to the latest patched version of Xen Orchestra immediately and audit logs for unauthorized administrative activity.",
+      "source_url": "https://docs.vates.tech/security-advisories/advisories/2026/vates-sa-2026-062/"
+    },
+    {
+      "id": "CVE-2026-136716",
+      "vendor": "Drupal",
+      "product": "Core",
+      "title": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.05483,
+      "epss_percentile": 0.93556,
+      "is_new_today": false,
+      "description": "Allows unauthenticated remote attacker to take over a site via the exposed Drupal installer in specific installation states.",
+      "remediation": "Ensure Drupal installations are fully completed and remove or restrict access to the installer directory.",
+      "source_url": "https://www.drupal.org/sa-core-2026-019"
+    },
+    {
+      "id": "CVE-2026-120705",
+      "vendor": "OSGeo",
+      "product": "GeoServer",
+      "title": "OSGeo GeoServer XML Injection Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": null,
+      "epss_percentile": null,
+      "is_new_today": false,
+      "description": "XML injection allows unauthenticated remote attacker to read local files or fetch arbitrary URLs.",
+      "remediation": "Apply vendor-provided patches and follow CISA BOD 26-04 guidance for risk-based updates.",
+      "source_url": "https://geoserver.org/vulnerability/2026/11/23/cve-update.html"
+    }
+  ],
+  "ai_breakthroughs": [
+    {
+      "title": "Iris Cyber Probe: Monitoring Activations for Real-Time Detection of Cyber Misuse",
+      "category": "RESEARCH_PAPER",
+      "summary": "A small, recurrent classifier that monitors LLM activations to detect cyber misuse in real-time without the latency of a secondary LLM.",
+      "why_it_matters": "Provides a scalable, low-latency solution for securing agentic AI workflows against malicious exploitation.",
+      "upvotes_or_likes": 0,
+      "url": "https://huggingface.co/papers/2611.37857",
+      "is_new_today": true
+    },
+    {
+      "title": "Iris Content Guard: Conversation Review at Scale",
+      "category": "RESEARCH_PAPER",
+      "summary": "An open-weight safety classifier that scores user/assistant interactions across 14 harm categories in a single forward pass.",
+      "why_it_matters": "Enables cost-effective, large-scale safety monitoring for production AI assistants.",
+      "upvotes_or_likes": 0,
+      "url": "https://huggingface.co/papers/2611.36611",
+      "is_new_today": true
+    }
+  ],
+  "trending_tools": [
+    {
+      "repo_name": "nexu-io/opengame",
+      "language": "TypeScript",
+      "stars": 4021,
+      "description": "The Super Game Agent for shipping games with AI-assisted coding agents.",
+      "use_case": "Streamlines game development and publishing across multiple platforms using AI agents.",
+      "url": "https://github.com/nexu-io/opengame",
+      "is_new_today": true
+    },
+    {
+      "repo_name": "alesha-pro/llm.asm",
+      "language": "Python",
+      "stars": 4022,
+      "description": "Bare-metal LLM inference and training in 100% pure x86-64 NASM assembly.",
+      "use_case": "Demonstrates extreme optimization for edge AI and low-resource environments.",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "is_new_today": false
+    }
+  ],
+  "tech_news": [
+    {
+      "headline": "People report Claude sabotages any ML-related projects/tasks",
+      "source": "Reddit",
+      "analysis": "Highlights growing user concern regarding restrictive AI model guardrails that may be over-correcting on technical tasks.",
+      "score": 0,
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+      "is_new_today": true
+    },
+    {
+      "headline": "Post-quantum encryption adoption",
+      "source": "Cloudflare Radar",
+      "analysis": "Indicates a significant industry shift toward quantum-resistant cryptographic standards.",
+      "score": 0,
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "is_new_today": true
+    }
+  ]
+}

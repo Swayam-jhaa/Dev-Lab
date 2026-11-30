@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-11-29 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-11-30 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
-> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
+> **Threat Assessment**: HIGH | **Active CVEs**: 3 | **AI Breakthroughs**: 2
 
 ### Highlights
-- [NEW] High-probability exploitation risk identified in Vates Xen Orchestra (CVE-2026-133469, EPSS 33.3%, 98.8th percentile) allowing unauthenticated admin takeover via malformed JSON tokens.
-- [NEW] Bare-metal LLM inference achieved in pure x86-64 assembly via llm.asm, executing Qwen3-0.6B in 12 KB with zero C or libc dependencies.
-- [NEW] thinkingmachines/Inkling-2-Mini and Sulphur-3 open-weights models record rapid community adoption for efficient vision-language task execution.
+- Critical authentication bypass in Vates Xen Orchestra (CVE-2026-133469) requires immediate patching due to its high EPSS score of 0.333.
+- OSGeo GeoServer remains a high-risk target; administrators must address the multi-CVE chain to prevent unauthenticated remote code execution.
+- New AI safety research, specifically Iris Cyber Probe, demonstrates a shift toward low-latency, activation-based monitoring for LLM misuse detection.
 
-👉 **[Read Full Daily Intelligence Report (2026-11-29)](reports/2026/11/2026-11-29.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-11-30)](reports/2026/11/2026-11-30.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
