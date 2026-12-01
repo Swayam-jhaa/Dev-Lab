@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-01",
+  "threat_level": "HIGH",
+  "yesterday_threat_level": "HIGH",
+  "executive_summary": "The global cyber threat climate remains HIGH today, heavily driven by critical high-probability exploitation vectors targeting geospatial infrastructure and enterprise CMS platforms. Most urgent is OSGeo GeoServer vulnerability CVE-2026-129243, which carries an exceptionally high EPSS score of 71.20% (99.4th percentile); when chained with related XML injection flaws like CVE-2026-120705, it allows unauthenticated attackers to execute arbitrary remote code. Additionally, newly surfaced vulnerabilities in Rejetto HTTP File Server (CVE-2026-61500) and TYPO3 CMS (CVE-2026-125160) pose session forgery and information disclosure risks, requiring immediate remediation under CISA BOD 26-04 guidance.\n\nIn Artificial Intelligence, open-weights momentum and agent safety frameworks dominate the landscape. Amazon introduced Amazon Ergo, a high-efficiency open-weights model designed for cost-effective enterprise execution, complementing heavily downloaded community releases such as SulphurAI's Sulphur-3 and Ternary-Bonsai-2.5-27B. On the research front, paper highlights include RevGuard, which introduces transactional, version-bound contracts to secure LLM workspace file modifications against execution race conditions, alongside advances in sparse Mixture-of-Experts (MoE) vision architectures.\n\nDeveloper tooling and ecosystem infrastructure are prioritizing low-level hardware performance and modern type safety. Astral announced the official 1.0 release of Ty, a high-speed Python type checker and language server aiming to streamline Python developer workflows. Concurrently, bare-metal engineering achieved a milestone with llm.asm, an assembly-only transformer engine, while privacy utilities like f-ck_data_brokers reflect an increasing shift toward open-source automated privacy enforcement.",
+  "key_takeaways": [
+    "CRITICAL RISK: OSGeo GeoServer CVE-2026-129243 features an EPSS exploit probability of 71.2% and enables unauthenticated RCE when combined with XML injection flaws.",
+    "NEW MODEL: Amazon announced 'Ergo', a fast and cost-effective open-weights model targeting scalable deployment.",
+    "NEW TOOLING: Astral released Ty 1.0, offering a ultra-fast Python type checker and language server ecosystem.",
+    "NEW SECURITY: Rejetto HTTP File Server CVE-2026-61500 exposes weak PRNG keys, allowing unauthenticated administrative session cookie forgery.",
+    "AGENT SAFETY: The RevGuard framework introduces transactional version-bound contracts to guarantee state integrity during autonomous LLM document edits."
+  ],
+  "cves": [
+    {
+      "id": "CVE-2026-129243",
+      "vendor": "OSGeo",
+      "product": "GeoServer",
+      "title": "OSGeo GeoServer Incorrect Authorization Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.71195,
+      "epss_percentile": 0.99417,
+      "is_new_today": true,
+      "description": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks. Can be chained with CVE-2026-120705 and related CVEs to achieve unauthenticated remote code execution.",
+      "remediation": "Apply vendor patches immediately per advisory GHSA-rv5g-g2r9-58rj and comply with CISA BOD 26-04 guidelines.",
+      "source_url": "https://geoserver.org/vulnerability/2026/11/23/cve-update.html"
+    },
+    {
+      "id": "CVE-2026-120705",
+      "vendor": "OSGeo",
+      "product": "GeoServer",
+      "title": "OSGeo GeoServer XML Injection Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.2124,
+      "epss_percentile": 0.97648,
+      "is_new_today": false,
+      "description": "OSGeo GeoServer contains an XML injection flaw in the WFS 2.0 GetFeatureById stored query, permitting arbitrary local file reading and SSRF attacks.",
+      "remediation": "Apply mitigations per vendor advisory GHSA-39mw-5chv-jh47 and enforce CISA BOD 26-04 triage guidelines.",
+      "source_url": "https://geoserver.org/vulnerability/2026/11/23/cve-update.html"
+    },
+    {
+      "id": "CVE-2026-61500",
+      "vendor": "Rejetto",
+      "product": "HTTP File Server (HFS)",
+      "title": "Rejetto HTTP File Server (HFS) Weak PRNG Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.05981,
+      "epss_percentile": 0.9346,
+      "is_new_today": true,
+      "description": "Rejetto HFS uses a cryptographically weak PRNG, allowing attackers to recover the session-cookie signing key from predictable login responses, forge admin cookies, and execute arbitrary code.",
+      "remediation": "Upgrade HTTP File Server to version 3.2.1 or later.",
+      "source_url": "https://github.com/rejetto/hfs/releases/tag/v3.2.1"
+    },
+    {
+      "id": "CVE-2026-125160",
+      "vendor": "TYPO3",
+      "product": "TYPO3 CMS",
+      "title": "TYPO3 CMS Information Disclosure Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.01119,
+      "epss_percentile": 0.67056,
+      "is_new_today": true,
+      "description": "TYPO3 CMS reveals sensitive path information in error messages, enabling remote unauthenticated attackers to determine public URLs of uploaded files and potentially trigger XSS.",
+      "remediation": "Apply vendor updates in advisory TYPO3-CORE-SA-2026-029.",
+      "source_url": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-029"
+    },
+    {
+      "id": "CVE-2026-136716",
+      "vendor": "Drupal",
+      "product": "Core",
+      "title": "Drupal Core Improper Check for Exceptional Conditions Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.05559,
+      "epss_percentile": 0.93024,
+      "is_new_today": false,
+      "description": "Drupal Core improperly handles exceptional installer states, allowing remote unauthenticated takeover of sites during incomplete installations.",
+      "remediation": "Apply Drupal security update SA-CORE-2026-019.",
+      "source_url": "https://www.drupal.org/sa-core-2026-019"
+    }
+  ],
+  "ai_breakthroughs": [
+    {
+      "title": "Amazon Ergo: Fast Open-Weights Model",
+      "category": "MODEL_RELEASE",
+      "summary": "Amazon announced Ergo, a high-speed, cost-effective open-weights model designed for developer accessibility and enterprise scaling.",
+      "why_it_matters": "Provides developers with a competitive open-weights foundation model optimized for inference speed and operational cost reduction.",
+      "upvotes_or_likes": 687,
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "is_new_today": true
+    },
+    {
+      "title": "RevGuard: Transactional Contracts for LLM Editing",
+      "category": "RESEARCH_PAPER",
+      "summary": "Introduces a transactional compiler layer that converts natural language LLM editing commands into version-bound edit contracts to prevent workspace write conflicts.",
+      "why_it_matters": "Prevents multi-agent race conditions and unauthorized file overwrites in automated software development environments.",
+      "upvotes_or_likes": 2,
+      "url": "https://huggingface.co/papers/2611.40161",
+      "is_new_today": true
+    },
+    {
+      "title": "SulphurAI/Sulphur-3",
+      "category": "MODEL_RELEASE",
+      "summary": "General AI open-weights model achieving high download velocity across multimodal tasks.",
+      "why_it_matters": "Expands high-throughput general reasoning options for self-hosted AI workloads.",
+      "upvotes_or_likes": 1640,
+      "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+      "is_new_today": true
+    },
+    {
+      "title": "Scaling MoE Image Generators with Better Representations",
+      "category": "RESEARCH_PAPER",
+      "summary": "Addresses the 'Sparsity Ceiling' in visual Mixture-of-Experts architectures to improve parameter scaling in generative image models.",
+      "why_it_matters": "Unlocks performance scaling for sparse visual models without encountering routing collapse.",
+      "upvotes_or_likes": 1,
+      "url": "https://huggingface.co/papers/2611.41781",
+      "is_new_today": true
+    }
+  ],
+  "trending_tools": [
+    {
+      "repo_name": "alesha-pro/llm.asm",
+      "language": "Assembly",
+      "stars": 4571,
+      "description": "Qwen3-0.6B inference and Mini-GPT trainer written in 100% pure x86-64 NASM assembly without dependencies or standard C libraries.",
+      "use_case": "Bare-metal and high-efficiency local LLM execution.",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "is_new_today": false
+    },
+    {
+      "repo_name": "gary23w/f-ck_data_brokers",
+      "language": "Python",
+      "stars": 3612,
+      "description": "Automated script sending opt-out and personal data deletion requests to consumer data brokers.",
+      "use_case": "Automated privacy enforcement and personal data protection.",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "is_new_today": true
+    },
+    {
+      "repo_name": "Reukix/Reloc",
+      "language": "Swift",
+      "stars": 4469,
+      "description": "iOS accessory-level location simulation engine using iAP2, MFi-v3, and NMEA protocols.",
+      "use_case": "Location-based mobile application testing and firmware simulation.",
+      "url": "https://github.com/Reukix/Reloc",
+      "is_new_today": true
+    },
+    {
+      "repo_name": "nexu-io/opengame",
+      "language": "TypeScript",
+      "stars": 4515,
+      "description": "AI game generation platform deploying playable games across mobile networks and messaging platforms.",
+      "use_case": "Autonomous game development and distribution via AI coding agents.",
+      "url": "https://github.com/nexu-io/opengame",
+      "is_new_today": false
+    }
+  ],
+  "tech_news": [
+    {
+      "headline": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "source": "Press Release",
+      "analysis": "Amazon enters the open-weights model ecosystem, expanding enterprise choices for high-efficiency foundation models.",
+      "score": 687,
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "is_new_today": true
+    },
+    {
+      "headline": "Ty 1.0: Fast Python type checker and language server",
+      "source": "Astral Blog",
+      "analysis": "Astral delivers a high-speed alternative for Python static analysis, driving performance improvements across the Python toolchain.",
+      "score": 340,
+      "url": "https://astral.sh/blog/ty-1.0",
+      "is_new_today": true
+    },
+    {
+      "headline": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "source": "Tech Blog",
+      "analysis": "Evaluates API economics and latency impacts of prompt caching timeouts in high-frequency multi-turn LLM agent workflows.",
+      "score": 298,
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "is_new_today": true
+    }
+  ]
+}

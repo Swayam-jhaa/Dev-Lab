@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-11-30 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-01 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
-> **Threat Assessment**: HIGH | **Active CVEs**: 3 | **AI Breakthroughs**: 2
+> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- Critical authentication bypass in Vates Xen Orchestra (CVE-2026-133469) requires immediate patching due to its high EPSS score of 0.333.
-- OSGeo GeoServer remains a high-risk target; administrators must address the multi-CVE chain to prevent unauthenticated remote code execution.
-- New AI safety research, specifically Iris Cyber Probe, demonstrates a shift toward low-latency, activation-based monitoring for LLM misuse detection.
+- CRITICAL RISK: OSGeo GeoServer CVE-2026-129243 features an EPSS exploit probability of 71.2% and enables unauthenticated RCE when combined with XML injection flaws.
+- NEW MODEL: Amazon announced 'Ergo', a fast and cost-effective open-weights model targeting scalable deployment.
+- NEW TOOLING: Astral released Ty 1.0, offering a ultra-fast Python type checker and language server ecosystem.
 
-👉 **[Read Full Daily Intelligence Report (2026-11-30)](reports/2026/11/2026-11-30.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-01)](reports/2026/12/2026-12-01.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
