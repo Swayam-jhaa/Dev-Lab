@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-01 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-03 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
-> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
+> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 2
 
 ### Highlights
-- CRITICAL RISK: OSGeo GeoServer CVE-2026-129243 features an EPSS exploit probability of 71.2% and enables unauthenticated RCE when combined with XML injection flaws.
-- NEW MODEL: Amazon announced 'Ergo', a fast and cost-effective open-weights model targeting scalable deployment.
-- NEW TOOLING: Astral released Ty 1.0, offering a ultra-fast Python type checker and language server ecosystem.
+- Critical RCE chains identified in GeoServer (CVE-2026-129243) require immediate patching; prioritize over lower-risk information disclosure bugs.
+- NSA has issued an urgent advisory regarding the transition to post-quantum cryptography, signaling a major shift in long-term data protection strategies.
+- New AI research is focusing heavily on memory-efficient world models and dexterous robotic manipulation, indicating a maturing field for embodied AI.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-01)](reports/2026/12/2026-12-01.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-03)](reports/2026/12/2026-12-03.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
