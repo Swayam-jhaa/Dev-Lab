@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-03 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-04 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
-> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 2
+> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 5
 
 ### Highlights
-- Critical RCE chains identified in GeoServer (CVE-2026-129243) require immediate patching; prioritize over lower-risk information disclosure bugs.
-- NSA has issued an urgent advisory regarding the transition to post-quantum cryptography, signaling a major shift in long-term data protection strategies.
-- New AI research is focusing heavily on memory-efficient world models and dexterous robotic manipulation, indicating a maturing field for embodied AI.
+- [NEW SECURITY] Acronis Backup plugin vulnerable to incorrect authorization information disclosure (CVE-2026-87887).
+- [CRITICAL EXPLOIT RISK] OSGeo GeoServer vulnerability chain (CVE-2026-129243, EPSS 71.20%) allows unauthenticated remote code execution.
+- [NEW AI RELEASE] Qwen4-35B-A3B and MiniMax-M4 open-weight Mixture-of-Experts models expand open multimodal capabilities.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-03)](reports/2026/12/2026-12-03.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-04)](reports/2026/12/2026-12-04.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
