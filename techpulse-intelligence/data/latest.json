@@ -1,16 +1,57 @@
 {
-  "date": "2026-12-04",
-  "threat_level": "HIGH",
+  "date": "2026-12-05",
+  "threat_level": "ELEVATED",
   "yesterday_threat_level": "HIGH",
-  "executive_summary": "The overall threat climate remains HIGH day-over-day, anchored by severe Remote Code Execution (RCE) attack vectors in infrastructure components. Leading today's risk profile is OSGeo GeoServer authorization bypass (CVE-2026-129243), boasting an extreme EPSS exploit probability of 71.20% (99.4th percentile), which can be chained with XML injection (CVE-2026-120705) to achieve unauthenticated RCE. Additionally, Rejetto HTTP File Server (CVE-2026-61500) presents an EPSS score of 55.32% (99.0th percentile) due to predictable PRNG key recovery. Organizations must immediately audit public-facing instances, prioritize emergency patching according to CISA BOD 26-04 guidance, and remediate newly disclosed authorization vulnerabilities in Acronis Backup plugins (CVE-2026-87887).\n\nAI research and open-weights releases demonstrate rapid diversification across multimodal foundation architectures and agentic world modeling. Highlighting today's model drops are Qwen4-35B-A3B and MiniMax-M4, an open-weight natively multimodal Mixture-of-Experts model, alongside Amazon Ergo and Europe's open Prelude 9B model. On the research front, novel paradigms like product-level world models for coding agents and Seoul World Model 2 illustrate how agentic AI is advancing from passive next-observation prediction to grounded, multi-perspective environment simulation.\n\nDeveloper ecosystem trends reflect an emphasis on cross-platform runtime engineering and post-quantum preparedness. Trending open-source tools such as WSM and Reims-Go enable native macOS GUI software execution directly on Windows hosts, while forma offers a lightweight pure-Rust 3D modeling engine tailored for AI agent tool-use via MCP. Simultaneously, Cloudflare's declaration to achieve complete post-quantum cryptography integration across its global network by 2027 marks a critical turning point for enterprise internet infrastructure security.",
+  "executive_summary": "The global cyber threat climate shifts from HIGH to ELEVATED today following the disclosure of significant authorization flaws in cloud infrastructure and identity management frameworks without observed zero-day wild exploitation. A primary focal point is CVE-2026-139934 in Microsoft Azure API Management (APIM) Classic instances, carrying an EPSS exploit probability of 1.50% (75th percentile). The vulnerability permits unauthenticated remote attackers to execute unauthorized administrative actions and extract secrets. Additionally, Ping Identity addressed privilege escalation and remote script execution flaws (CVE-2026-80325, CVE-2026-80326) in PingIDM. Security teams must enforce immediate credential rotation for affected APIM services and comply with CISA BOD 26-04 triage guidelines.",
   "key_takeaways": [
-    "[NEW SECURITY] Acronis Backup plugin vulnerable to incorrect authorization information disclosure (CVE-2026-87887).",
-    "[CRITICAL EXPLOIT RISK] OSGeo GeoServer vulnerability chain (CVE-2026-129243, EPSS 71.20%) allows unauthenticated remote code execution.",
-    "[NEW AI RELEASE] Qwen4-35B-A3B and MiniMax-M4 open-weight Mixture-of-Experts models expand open multimodal capabilities.",
-    "[NEW DEV TOOL] WSM and Reims-Go surface on GitHub, introducing GPU-accelerated macOS app integration on Windows hosts.",
-    "[INDUSTRY SHIFT] Cloudflare announces complete post-quantum cryptography transition targeted for 2027."
+    "Microsoft Azure API Management flaw (CVE-2026-139934) permits unauthenticated administrative secret extraction; immediate secret rotation and CISA BOD 26-04 compliance are required.",
+    "Unsloth released Qwen4-35B-A3B-GGUF quantizations, drastically expanding local memory-efficient deployment for 35B-parameter multimodal models.",
+    "New AI research introduces Copanion for trustworthy autonomous research agents and ARC3D for agentic build-audit-fix loops in 3D environment reconstruction.",
+    "Open-source tool Lyra demonstrates end-to-end 326M parameter Transformer pretraining pipelines on consumer-grade hardware (single RTX 3060 Ti)."
   ],
   "cves": [
+    {
+      "id": "CVE-2026-139934",
+      "vendor": "Microsoft",
+      "product": "Azure API Management (APIM)",
+      "title": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.01499,
+      "epss_percentile": 0.75151,
+      "is_new_today": true,
+      "description": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
+      "remediation": "Rotate all affected credentials and API secrets immediately. Follow vendor updates on MSRC and implement CISA BOD 26-04 guidance for forensics triage and cloud service mitigations.",
+      "source_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934"
+    },
+    {
+      "id": "CVE-2026-80325",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "title": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.00697,
+      "epss_percentile": 0.54434,
+      "is_new_today": true,
+      "description": "Ping Identity PingIDM contains an incorrect permission assignment vulnerability allowing an authenticated user to execute arbitrary scripts on the IDM server via policy object validation.",
+      "remediation": "Apply vendor security patches for PingIDM according to PingIDM SECADV202607 and ensure strict policy object validation.",
+      "source_url": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607"
+    },
+    {
+      "id": "CVE-2026-80326",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "title": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.00605,
+      "epss_percentile": 0.5041,
+      "is_new_today": true,
+      "description": "Ping Identity PingIDM contains an improper permission preservation vulnerability allowing lower-privileged users to bypass field-level access controls through managed object copying.",
+      "remediation": "Upgrade PingIDM instances to patched releases to enforce strict field-level access control boundaries.",
+      "source_url": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607"
+    },
     {
       "id": "CVE-2026-87887",
       "vendor": "Acronis",
@@ -18,11 +59,11 @@
       "title": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
       "severity": "HIGH",
       "is_actively_exploited": false,
-      "epss_score": null,
-      "epss_percentile": null,
-      "is_new_today": true,
-      "description": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
-      "remediation": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA BOD 26-04 guidance.",
+      "epss_score": 0.01841,
+      "epss_percentile": 0.79733,
+      "is_new_today": false,
+      "description": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability allowing sensitive information disclosure.",
+      "remediation": "Update the Acronis Backup extension/plugin to the latest vendor release as outlined in advisory SEC-12645.",
       "source_url": "https://security-advisory.acronis.com/advisories/SEC-12645"
     },
     {
@@ -33,99 +74,48 @@
       "severity": "HIGH",
       "is_actively_exploited": false,
       "epss_score": 0.00857,
-      "epss_percentile": 0.59651,
+      "epss_percentile": 0.59679,
       "is_new_today": false,
-      "description": "TYPO3 CMS contains an error message vulnerability that allows unauthenticated remote attackers to disclose upload storage paths and determine public URLs of uploaded files.",
-      "remediation": "Apply updates according to vendor advisory TYPO3-CORE-SA-2026-029 and CISA BOD 26-04 directives.",
+      "description": "TYPO3 CMS generates error messages revealing upload storage paths and public URLs of uploaded files, potentially leading to cross-site scripting vulnerabilities.",
+      "remediation": "Apply TYPO3 core security update TYPO3-CORE-SA-2026-029 and restrict upload directory indexing.",
       "source_url": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-029"
-    },
-    {
-      "id": "CVE-2026-61500",
-      "vendor": "Rejetto",
-      "product": "HTTP File Server (HFS)",
-      "title": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-      "severity": "HIGH",
-      "is_actively_exploited": false,
-      "epss_score": 0.5532,
-      "epss_percentile": 0.9905,
-      "is_new_today": false,
-      "description": "Rejetto HFS uses a weak PRNG allowing remote attackers to recover session-cookie signing keys, forge administrator cookies, and execute arbitrary code.",
-      "remediation": "Upgrade to Rejetto HFS v3.2.1 or higher immediately following vendor guidance.",
-      "source_url": "https://github.com/rejetto/hfs/releases/tag/v3.2.1"
-    },
-    {
-      "id": "CVE-2026-120705",
-      "vendor": "OSGeo",
-      "product": "GeoServer",
-      "title": "OSGeo GeoServer XML Injection Vulnerability",
-      "severity": "HIGH",
-      "is_actively_exploited": false,
-      "epss_score": 0.22743,
-      "epss_percentile": 0.97783,
-      "is_new_today": false,
-      "description": "GeoServer XML injection vulnerability allowing unauthenticated remote attackers to read local text files or fetch attacker-controlled URLs via WFS 2.0 GetFeatureById queries.",
-      "remediation": "Apply latest GeoServer security updates to break the multi-CVE exploit chain.",
-      "source_url": "https://geoserver.org/vulnerability/2026/11/23/cve-update.html"
-    },
-    {
-      "id": "CVE-2026-129243",
-      "vendor": "OSGeo",
-      "product": "GeoServer",
-      "title": "OSGeo GeoServer Incorrect Authorization Vulnerability",
-      "severity": "HIGH",
-      "is_actively_exploited": false,
-      "epss_score": 0.71195,
-      "epss_percentile": 0.99419,
-      "is_new_today": false,
-      "description": "Incorrect authorization vulnerability allowing remote attackers to bypass role checks and invoke restricted operations via prefixed service parameters, chainable to achieve RCE.",
-      "remediation": "Immediately apply security patches released by GeoServer project maintenance team.",
-      "source_url": "https://geoserver.org/vulnerability/2026/11/23/cve-update.html"
     }
   ],
   "ai_breakthroughs": [
     {
-      "title": "Qwen/Qwen4-35B-A3B",
-      "category": "MODEL_RELEASE",
-      "summary": "35B parameter multimodal image-text-to-text open-weights model release.",
-      "why_it_matters": "Provides strong open-weights multimodal baseline performance for large-scale enterprise integration.",
-      "upvotes_or_likes": 1421,
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "is_new_today": true
-    },
-    {
-      "title": "Amazon-FMR/Ergo",
-      "category": "MODEL_RELEASE",
-      "summary": "Open text-generation foundational model release hosted on Hugging Face.",
-      "why_it_matters": "High community traction for specialized text-generation tasks.",
-      "upvotes_or_likes": 2064,
-      "url": "https://huggingface.co/Amazon-FMR/Ergo",
-      "is_new_today": true
-    },
-    {
-      "title": "baidu/Unlimited-SVG",
-      "category": "MODEL_RELEASE",
-      "summary": "Multimodal image-text-to-text model optimized for scalable vector graphics production.",
-      "why_it_matters": "Enables precise code and graphic generation workflows directly from visual and textual prompts.",
-      "upvotes_or_likes": 1629,
-      "url": "https://huggingface.co/baidu/Unlimited-SVG",
-      "is_new_today": true
-    },
-    {
-      "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
+      "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
       "category": "RESEARCH_PAPER",
-      "summary": "Research advocating product-level state prediction over local observation prediction for coding LLM agents.",
-      "why_it_matters": "Improves long-horizon planning accuracy and code reliability for autonomous coding agents.",
-      "upvotes_or_likes": 0,
-      "url": "https://huggingface.co/papers/2612.04946",
+      "summary": "Proposes architectural principles for trustworthy autonomous AI research agents to reduce local exploration stagnation, prevent hallucinated scientific findings, and provide verifiable execution trajectories.",
+      "why_it_matters": "Improves reliability and human oversight when deploying autonomous AI agents for scientific discovery and automated software engineering.",
+      "upvotes_or_likes": 1,
+      "url": "https://huggingface.co/papers/2612.04936",
       "is_new_today": true
     },
     {
-      "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+      "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
       "category": "RESEARCH_PAPER",
-      "summary": "Agentic urban simulation world model synthesizing multi-height ground and aerial video rendering across real-world geography.",
-      "why_it_matters": "Advances physical-world agent simulation and autonomous urban planning capabilities.",
-      "upvotes_or_likes": 18,
-      "url": "https://huggingface.co/papers/2612.05086",
+      "summary": "Introduces an LLM agent controller operating in a build-audit-fix loop to reconstruct complete, decomposable 3D scenes from multi-view video and LiDAR data.",
+      "why_it_matters": "Enables robust, object-aware 3D world modeling for autonomous driving and spatial computing applications.",
+      "upvotes_or_likes": 1,
+      "url": "https://huggingface.co/papers/2612.02599",
+      "is_new_today": true
+    },
+    {
+      "title": "IPE: Inverse Physics Engine for Video",
+      "category": "RESEARCH_PAPER",
+      "summary": "Presents a feed-forward neural network recovering pixel-aligned dense physical properties directly from real video via Bayesian fusion without simulator fitting.",
+      "why_it_matters": "Allows visual models to infer real-world physical dynamics directly from video feeds in real time.",
+      "upvotes_or_likes": 2,
+      "url": "https://huggingface.co/papers/2612.06280",
+      "is_new_today": true
+    },
+    {
+      "title": "unsloth/Qwen4-35B-A3B-GGUF",
+      "category": "MODEL_RELEASE",
+      "summary": "GGUF quantized weights for the Qwen4 35B multimodal vision-language model, optimized for low-vram local inference.",
+      "why_it_matters": "Democratizes access to high-parameter multimodal models on consumer hardware and local developer workstations.",
+      "upvotes_or_likes": 1625,
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
       "is_new_today": true
     }
   ],
@@ -133,71 +123,63 @@
     {
       "repo_name": "wrong-nebula/forma",
       "language": "Rust",
-      "stars": 5726,
-      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "use_case": "Enables autonomous AI agents to perform 3D B-rep modeling programmatically via Model Context Protocol.",
+      "stars": 8734,
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents with a 3D B-rep modeling engine, CLI, and MCP server.",
+      "use_case": "Provides a lightweight 3D geometry engine for AI agents operating over Model Context Protocol (MCP).",
       "url": "https://github.com/wrong-nebula/forma",
       "is_new_today": false
     },
     {
       "repo_name": "mxhm11cr/WSM",
       "language": "C++",
-      "stars": 2413,
-      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-      "use_case": "Integrated desktop runtime for executing native macOS applications inside Windows environments.",
+      "stars": 3517,
+      "description": "Runs macOS applications directly on Windows desktops using a background runtime and integrated native windows.",
+      "use_case": "Enables cross-platform desktop application execution without full virtual machine overhead.",
       "url": "https://github.com/mxhm11cr/WSM",
-      "is_new_today": true
+      "is_new_today": false
     },
     {
-      "repo_name": "Nwflower/Reims-Go",
-      "language": "Go",
-      "stars": 2093,
-      "description": "Portable GPU-accelerated macOS VM launcher for Windows.",
-      "use_case": "Lightweight GPU-accelerated virtual machine orchestration for running macOS GUI systems on Windows.",
-      "url": "https://github.com/Nwflower/Reims-Go",
+      "repo_name": "luka0x12/Lyra",
+      "language": "Python",
+      "stars": 1580,
+      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single consumer RTX 3060 Ti GPU.",
+      "use_case": "Serves as an educational and operational blueprint for custom LLM pretraining on single GPU setups.",
+      "url": "https://github.com/luka0x12/Lyra",
       "is_new_today": true
     },
     {
       "repo_name": "Wangdev0/ebti",
       "language": "TypeScript",
-      "stars": 1160,
-      "description": "Open-source market event engine normalizing Solana, Robinhood Chain, and file imports into verifiable records.",
-      "use_case": "Multi-chain financial event parsing and deterministic record verification.",
+      "stars": 1162,
+      "description": "Open-source market event engine unifying Solana, Robinhood Chain, and file inputs into verifiable recomputable records.",
+      "use_case": "Simplifies multi-chain and web2 market activity auditing and event stream processing.",
       "url": "https://github.com/Wangdev0/ebti",
       "is_new_today": false
     }
   ],
   "tech_news": [
     {
-      "headline": "Prelude 9B open European model",
-      "source": "OpenEUrollm Blog",
-      "analysis": "European sovereign AI effort introducing a 9B open model aligned with regional language regulatory frameworks.",
-      "score": 842,
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "headline": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "source": "Blog",
+      "analysis": "Highlights how modern automated reasoning and LLM systems are surfacing historical or classified mathematical vulnerabilities independently.",
+      "score": 929,
+      "url": "https://an.dywa.ng/ecc.html",
       "is_new_today": true
     },
     {
-      "headline": "Cloudflare will be fully post-quantum in 2027",
-      "source": "Cloudflare Blog",
-      "analysis": "Cloudflare commits to complete PQC adoption across core protocol stacks to safeguard against future quantum threats.",
-      "score": 796,
-      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "headline": "My OpenAI Dot made a discovery without me asking",
+      "source": "Blog",
+      "analysis": "Explores emergent autonomous research actions where personal AI assistants initiate non-prompted problem solving.",
+      "score": 672,
+      "url": "https://echo.ls/dots-cwc/",
       "is_new_today": true
     },
     {
-      "headline": "How far behind are open-weight models?",
-      "source": "Sebastian Raschka Blog",
-      "analysis": "Analytical benchmark comparison evaluating performance parity between proprietary frontier models and leading open-weight releases.",
-      "score": 588,
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "is_new_today": true
-    },
-    {
-      "headline": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "source": "GitHub",
-      "analysis": "Open release of an MoE foundation model supporting native multimodal processing.",
-      "score": 451,
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "headline": "Google Play Integrity locks out alternative operating systems",
+      "source": "Consumer Rights Wiki",
+      "analysis": "Discusses tighter hardware attestation policies on Android ecosystem devices limiting third-party mobile OS compatibility.",
+      "score": 382,
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
       "is_new_today": true
     }
   ]

@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-04 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-05 ![Threat](https://img.shields.io/badge/THREAT-ELEVATED-yellow?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
-> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 5
+> **Threat Assessment**: ELEVATED | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- [NEW SECURITY] Acronis Backup plugin vulnerable to incorrect authorization information disclosure (CVE-2026-87887).
-- [CRITICAL EXPLOIT RISK] OSGeo GeoServer vulnerability chain (CVE-2026-129243, EPSS 71.20%) allows unauthenticated remote code execution.
-- [NEW AI RELEASE] Qwen4-35B-A3B and MiniMax-M4 open-weight Mixture-of-Experts models expand open multimodal capabilities.
+- Microsoft Azure API Management flaw (CVE-2026-139934) permits unauthenticated administrative secret extraction; immediate secret rotation and CISA BOD 26-04 compliance are required.
+- Unsloth released Qwen4-35B-A3B-GGUF quantizations, drastically expanding local memory-efficient deployment for 35B-parameter multimodal models.
+- New AI research introduces Copanion for trustworthy autonomous research agents and ARC3D for agentic build-audit-fix loops in 3D environment reconstruction.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-04)](reports/2026/12/2026-12-04.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-05)](reports/2026/12/2026-12-05.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---

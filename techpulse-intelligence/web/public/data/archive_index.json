@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-05",
+    "threat_level": "ELEVATED",
+    "yesterday_threat_level": "HIGH",
+    "top_epss": 0.0184,
+    "summary": "The global cyber threat climate shifts from HIGH to ELEVATED today following the disclosure of significant authorization flaws in cloud infrastructure and identity management frameworks without observ...",
+    "cves_count": 5,
+    "ai_count": 4,
+    "tools_count": 4,
+    "news_count": 3,
+    "json_path": "data/2026/12/2026-12-05.json",
+    "md_path": "reports/2026/12/2026-12-05.md"
+  },
+  {
     "date": "2026-12-04",
     "threat_level": "HIGH",
     "yesterday_threat_level": "HIGH",
