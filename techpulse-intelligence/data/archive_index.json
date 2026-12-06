@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-06",
+    "threat_level": "ELEVATED",
+    "yesterday_threat_level": "ELEVATED",
+    "top_epss": 0.0184,
+    "summary": "The global cybersecurity posture remains at ELEVATED today, matching yesterday's baseline threat climate. Security teams must prioritize authorization and access control vulnerabilities across cloud a...",
+    "cves_count": 5,
+    "ai_count": 4,
+    "tools_count": 4,
+    "news_count": 3,
+    "json_path": "data/2026/12/2026-12-06.json",
+    "md_path": "reports/2026/12/2026-12-06.md"
+  },
+  {
     "date": "2026-12-05",
     "threat_level": "ELEVATED",
     "yesterday_threat_level": "HIGH",
