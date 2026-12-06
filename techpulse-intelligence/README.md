@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-05 ![Threat](https://img.shields.io/badge/THREAT-ELEVATED-yellow?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-06 ![Threat](https://img.shields.io/badge/THREAT-ELEVATED-yellow?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
 > **Threat Assessment**: ELEVATED | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- Microsoft Azure API Management flaw (CVE-2026-139934) permits unauthenticated administrative secret extraction; immediate secret rotation and CISA BOD 26-04 compliance are required.
-- Unsloth released Qwen4-35B-A3B-GGUF quantizations, drastically expanding local memory-efficient deployment for 35B-parameter multimodal models.
-- New AI research introduces Copanion for trustworthy autonomous research agents and ARC3D for agentic build-audit-fix loops in 3D environment reconstruction.
+- Anthropic and OpenAI issued a landmark joint statement addressing recent advances in cryptography (NEW TODAY).
+- Qwen released Qwen4-35B-A3B, a high-capacity open multimodal model alongside Amazon's Ergo and Baidu's Unlimited-SVG (NEW TODAY).
+- OpenAI published openai/mcpfs, delivering Rust-native Model Context Protocol filesystem tools for agent integrations (NEW TODAY).
 
-👉 **[Read Full Daily Intelligence Report (2026-12-05)](reports/2026/12/2026-12-05.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-06)](reports/2026/12/2026-12-06.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
