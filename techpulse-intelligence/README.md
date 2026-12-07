@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-06 ![Threat](https://img.shields.io/badge/THREAT-ELEVATED-yellow?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-07 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
-> **Threat Assessment**: ELEVATED | **Active CVEs**: 5 | **AI Breakthroughs**: 4
+> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- Anthropic and OpenAI issued a landmark joint statement addressing recent advances in cryptography (NEW TODAY).
-- Qwen released Qwen4-35B-A3B, a high-capacity open multimodal model alongside Amazon's Ergo and Baidu's Unlimited-SVG (NEW TODAY).
-- OpenAI published openai/mcpfs, delivering Rust-native Model Context Protocol filesystem tools for agent integrations (NEW TODAY).
+- NEW: Enterprise cloud and identity platforms face critical advisories in Microsoft Azure APIM (CVE-2026-139934) and PingIDM (CVE-2026-80325, CVE-2026-80326), requiring urgent patch triage and secrets rotation.
+- NEW: Research highlights systemic cross-context disclosure risks in self-evolving AI agents, where saved memory procedures inadvertently grant ambient authority across tenant boundaries.
+- NEW: Rust-based MCP tooling takes center stage with sculta (12.3k stars), providing a 1.2 MB headless 3D engine for AI agent workflows.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-06)](reports/2026/12/2026-12-06.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-07)](reports/2026/12/2026-12-07.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
