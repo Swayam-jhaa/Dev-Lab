@@ -1,16 +1,29 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "threat_level": "HIGH",
-  "yesterday_threat_level": "ELEVATED",
-  "executive_summary": "The global cyber threat climate escalates from ELEVATED to HIGH today following critical security advisories targeting core cloud identity and API control planes. Key vulnerabilities published affect Microsoft Azure API Management (CVE-2026-139934, EPSS 2.8%) and Ping Identity PingIDM (CVE-2026-80325 and CVE-2026-80326, EPSS up to 3.1%). Unauthenticated remote attackers can leverage Azure APIM classic vulnerabilities to perform administrative and secrets-management operations, while authenticated attackers in PingIDM can bypass access controls to execute arbitrary scripts on IDM servers. Security teams must prioritize immediate credential rotation for affected Azure APIM resources and enforce strict patching under CISA BOD 26-04 guidance.\n\nAI research breakthroughs today center on agent safety mechanics, context leakage, and internal model representations. Notable publications demonstrate how self-evolving LLM agents develop ambient authority leaks across authorization boundaries when storing lessons learned from prior user sessions. Additional work isolated neural circuit mechanisms where refused jailbreak attempts cause persistent downstream suspicion toward subsequent legitimate user queries. On the open-weights model front, Unsloth's GGUF quantized releases for Qwen4-35B-A3B continue to gain massive community engagement for local multimodal execution.\n\nDeveloper tooling velocity is anchored by lightweight Model Context Protocol (MCP) tooling and specialized runtime engines. A standout project is wrong-nebula/sculta, a 1.2 MB pure-Rust rewrite of headless Blender designed specifically as an MCP server for AI-driven 3D B-rep modeling. Additionally, WebAssembly advancements reached a notable milestone with Android 17 demonstrated running natively within a browser tab via WebAssembly unkernel compilation. Additionally, hardware engineering guidelines and RCE advisories in remote access platforms like TeamViewer highlight an active operational shift across system engineering domains.",
+  "yesterday_threat_level": "HIGH",
+  "executive_summary": "The global threat landscape maintains a HIGH posture day-over-day, anchored by critical vulnerabilities across core enterprise infrastructure and identity management systems. Today's intelligence highlights a newly identified cross-site scripting flaw in Microsoft Exchange Server (CVE-2026-145693) impacting Outlook on the Web, alongside persistent administrative authorization flaws in Azure API Management (CVE-2026-139934). Furthermore, identity control plane risks remain elevated due to Ping Identity PingIDM vulnerabilities, specifically CVE-2026-80325, which carries a critical EPSS exploit probability score of 32.44% (98.38th percentile). Enterprise security teams must prioritize immediate credential rotation and patch application in accordance with CISA BOD 26-04.\n\nIn artificial intelligence research and open weights, community adoption continues to surge around multimodal model releases and synthetic self-improvement frameworks. Today saw significant traction for Qwen's Qwen4-35B-A3B vision-language model alongside Amazon's open Ergo model release. On the research frontier, papers such as 'Imitation Imports a Teacher's Mistakes' highlight the risks of error propagation during model distillation pipelines, while Code2RSI introduces structured agent harnesses for real-to-sim world model verification.\n\nDeveloper tooling velocity is highlighted by specialized, agent-tailored engines and low-level system compatibility projects. Sculta, a 1.2 MB pure-Rust rewrite of headless Blender designed for AI agent 3D modeling via MCP, leads developer mindshare alongside cross-platform translation layers. Additionally, infrastructure security discussions have intensified around a newly disclosed kernel vulnerability allowing unprivileged Linux users to hijack TCP ports across kernel versions 4.11 and later.",
   "key_takeaways": [
-    "NEW: Enterprise cloud and identity platforms face critical advisories in Microsoft Azure APIM (CVE-2026-139934) and PingIDM (CVE-2026-80325, CVE-2026-80326), requiring urgent patch triage and secrets rotation.",
-    "NEW: Research highlights systemic cross-context disclosure risks in self-evolving AI agents, where saved memory procedures inadvertently grant ambient authority across tenant boundaries.",
-    "NEW: Rust-based MCP tooling takes center stage with sculta (12.3k stars), providing a 1.2 MB headless 3D engine for AI agent workflows.",
-    "NEW: Android 17 demonstrated compiled to WebAssembly unkernels running directly inside standard web browser tabs.",
-    "An active RCE vulnerability in TeamViewer (TV-2026-1017) underscores ongoing risks in enterprise remote management utilities."
+    "New Microsoft Exchange Server XSS vulnerability (CVE-2026-145693) allows unauthenticated OWA session hijacking via malicious emails (New Today).",
+    "Ping Identity PingIDM flaw CVE-2026-80325 exhibits a high exploit probability with an EPSS score of 32.44% (98.38th percentile).",
+    "Qwen released Qwen4-35B-A3B alongside Amazon's Ergo, driving open-weights multimodal and text generation capabilities (New Today).",
+    "Unprivileged Linux kernel port hijacking flaw (kernel 4.11+) poses interception risks for containerized and multi-tenant environments (New Today)."
   ],
   "cves": [
+    {
+      "id": "CVE-2026-145693",
+      "vendor": "Microsoft",
+      "product": "Exchange Server",
+      "title": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (XSS)",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.03058,
+      "epss_percentile": 0.88066,
+      "is_new_today": true,
+      "description": "Microsoft Exchange Server contains an improper neutralization of input vulnerability in Outlook on the web (OWA). An unauthenticated attacker can send a specially crafted email that executes script in the target user's session upon viewing.",
+      "remediation": "Apply Microsoft vendor mitigations immediately and deploy permanent security updates as soon as available in alignment with CISA BOD 26-04.",
+      "source_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693"
+    },
     {
       "id": "CVE-2026-139934",
       "vendor": "Microsoft",
@@ -18,25 +31,25 @@
       "title": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
       "severity": "HIGH",
       "is_actively_exploited": false,
-      "epss_score": 0.02827,
-      "epss_percentile": 0.87091,
+      "epss_score": 0.04036,
+      "epss_percentile": 0.90948,
       "is_new_today": false,
-      "description": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
-      "remediation": "Apply mitigations in accordance with vendor instructions, including rotating affected credentials and secrets and inspecting system logs per CISA BOD 26-04 guidance.",
+      "description": "Microsoft Azure API Management contains an incorrect authorization vulnerability allowing unauthenticated remote attackers to send crafted requests to APIM Classic instances to perform unauthorized administrative operations.",
+      "remediation": "Rotate affected API Management credentials and secrets, review diagnostic logs for unauthorized access, and adhere to CISA BOD 26-04 guidance.",
       "source_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934"
     },
     {
       "id": "CVE-2026-80325",
       "vendor": "Ping Identity",
       "product": "PingIDM",
-      "title": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "title": "Ping Identity PingIDM Incorrect Permission Assignment Vulnerability",
       "severity": "HIGH",
       "is_actively_exploited": false,
-      "epss_score": 0.03063,
-      "epss_percentile": 0.88074,
+      "epss_score": 0.32436,
+      "epss_percentile": 0.9838,
       "is_new_today": false,
-      "description": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server.",
-      "remediation": "Upgrade PingIDM to the patched vendor build following SECADV202607 advisory instructions and CISA BOD 26-04 guidelines.",
+      "description": "Ping Identity PingIDM contains an incorrect permission assignment vulnerability that allows authenticated users to execute arbitrary scripts on the IDM server via policy object validation.",
+      "remediation": "Apply vendor patches from Ping Identity advisory SECADV202607 and enforce CISA BOD 26-04 directives.",
       "source_url": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607"
     },
     {
@@ -47,76 +60,62 @@
       "severity": "HIGH",
       "is_actively_exploited": false,
       "epss_score": 0.02527,
-      "epss_percentile": 0.85461,
+      "epss_percentile": 0.85474,
       "is_new_today": false,
-      "description": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying, obtaining elevated privileges.",
-      "remediation": "Apply security update SECADV202607 provided by Ping Identity.",
+      "description": "Improper permission preservation in PingIDM allows low-privileged users to bypass field-level access controls through managed object copying to gain elevated permissions.",
+      "remediation": "Deploy Ping Identity mitigation guidance SECADV202607 and review internal field-level access control assignments.",
       "source_url": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607"
     },
     {
       "id": "CVE-2026-87887",
       "vendor": "Acronis",
       "product": "Acronis Backup",
-      "title": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+      "title": "Acronis Backup Incorrect Authorization Vulnerability",
       "severity": "HIGH",
       "is_actively_exploited": false,
       "epss_score": 0.01841,
-      "epss_percentile": 0.79794,
+      "epss_percentile": 0.79811,
       "is_new_today": false,
-      "description": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
-      "remediation": "Update Acronis Backup plugins for cPanel/WHM and Plesk to SEC-12645 patched builds.",
+      "description": "Acronis Backup plugins for cPanel & WHM and Plesk contain an incorrect authorization flaw leading to unauthorized sensitive information disclosure.",
+      "remediation": "Update Acronis Backup extensions to the latest version per security advisory SEC-12645.",
       "source_url": "https://security-advisory.acronis.com/advisories/SEC-12645"
-    },
-    {
-      "id": "CVE-2026-125160",
-      "vendor": "TYPO3",
-      "product": "TYPO3 CMS",
-      "title": "TYPO3 CMS Information Disclosure Vulnerability",
-      "severity": "HIGH",
-      "is_actively_exploited": false,
-      "epss_score": 0.0092,
-      "epss_percentile": 0.61593,
-      "is_new_today": false,
-      "description": "TYPO3 CMS generates error messages disclosing upload storage paths and public URLs of uploaded files, potentially enabling secondary cross-site scripting under specific configurations.",
-      "remediation": "Update TYPO3 CMS core installation to version matching advisory SA-2026-029.",
-      "source_url": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-029"
     }
   ],
   "ai_breakthroughs": [
     {
-      "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
-      "category": "RESEARCH_PAPER",
-      "summary": "Examines how self-evolving LLM agents write procedural notes from past interactions and reuse them across different authorization contexts, creating security disclosure leaks under standard operation.",
-      "why_it_matters": "Highlights structural safety risks when LLMs retain agent memory across multi-tenant or contextual authorization boundaries.",
-      "upvotes_or_likes": 0,
-      "url": "https://huggingface.co/papers/2612.07857",
-      "is_new_today": true
-    },
-    {
-      "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
-      "category": "RESEARCH_PAPER",
-      "summary": "Traces how refusal of a jailbreak attempt creates a persistent neural circuit state in open-weight LLMs that leads to false-positive refusals on subsequent harmless queries.",
-      "why_it_matters": "Enables researchers to remove refusal-state bias without weakening core model guardrails against malicious prompts.",
-      "upvotes_or_likes": 7,
-      "url": "https://huggingface.co/papers/2612.07331",
-      "is_new_today": true
-    },
-    {
-      "title": "unsloth/Qwen4-35B-A3B-GGUF",
+      "title": "Qwen4-35B-A3B",
       "category": "MODEL_RELEASE",
-      "summary": "Highly optimized GGUF quantizations for Qwen4-35B-A3B multimodal image-text-to-text foundational model.",
-      "why_it_matters": "Dramatically lowers memory hardware requirements for running frontier 35B multimodal models on local compute infrastructure.",
-      "upvotes_or_likes": 2310,
-      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "summary": "High-capacity open vision-language model supporting combined image-text-to-text generative tasks.",
+      "why_it_matters": "Provides developers with an open-weights multimodal baseline capable of complex visual reasoning and tool interaction.",
+      "upvotes_or_likes": 6759,
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "is_new_today": true
     },
     {
-      "title": "The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open",
+      "title": "Amazon Ergo",
+      "category": "MODEL_RELEASE",
+      "summary": "Open-weights text generation model released by Amazon-FMR team.",
+      "why_it_matters": "Expands open foundation model choices for agentic workflows and standard enterprise language tasks.",
+      "upvotes_or_likes": 2674,
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "is_new_today": true
+    },
+    {
+      "title": "Imitation Imports a Teacher's Mistakes",
       "category": "RESEARCH_PAPER",
-      "summary": "Investigates subliminal trait transfer across distilled student models when attempting to forbid specific token outputs.",
-      "why_it_matters": "Demonstrates limitations of superficial output filtering when alignment training AI models on synthetic outputs.",
-      "upvotes_or_likes": 7,
-      "url": "https://huggingface.co/papers/2611.02509",
+      "summary": "Investigates error propagation in student AI models when learning from distilled teacher outputs.",
+      "why_it_matters": "Demonstrates how post-training distillation risks entrenching silent failure modes and reasoning hallucinations across model generations.",
+      "upvotes_or_likes": 0,
+      "url": "https://huggingface.co/papers/2612.11691",
+      "is_new_today": true
+    },
+    {
+      "title": "Code2RSI: Recursive Self-Improvement for Real-to-Sim World Models",
+      "category": "RESEARCH_PAPER",
+      "summary": "An agentic framework structuring world model construction via task-specific harnesses connecting code to simulation physics.",
+      "why_it_matters": "Bridges the gap between visual plausibility and true physical interaction fidelity in synthetic robotics training.",
+      "upvotes_or_likes": 0,
+      "url": "https://huggingface.co/papers/2611.40749",
       "is_new_today": true
     }
   ],
@@ -124,71 +123,46 @@
     {
       "repo_name": "wrong-nebula/sculta",
       "language": "Rust",
-      "stars": 12342,
-      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "use_case": "Enables autonomous AI agents to perform CAD and 3D B-rep modeling via Model Context Protocol integrations without heavy Blender dependencies.",
+      "stars": 13579,
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — featuring 3D B-rep modeling engine, CLI, and MCP server.",
+      "use_case": "Enables automated CAD modeling and 3D spatial execution directly within AI agent and Model Context Protocol workflows.",
       "url": "https://github.com/wrong-nebula/sculta",
-      "is_new_today": true
+      "is_new_today": false
     },
     {
       "repo_name": "larpcity/larp",
       "language": "HLSL",
-      "stars": 8181,
-      "description": "larp (CNF Build) - GPL-3.0 Xbox Series to Windows D3D12 compatibility layer source",
-      "use_case": "High-performance DirectX 12 translation layer for platform application compatibility.",
+      "stars": 11108,
+      "description": "Xbox Series to Windows D3D12 compatibility layer source implementation.",
+      "use_case": "Provides runtime graphic command translation and DirectX 12 interoperability between console APIs and Windows desktop targets.",
       "url": "https://github.com/larpcity/larp",
+      "is_new_today": false
+    },
+    {
+      "repo_name": "HKUDS/Game-Anything",
+      "language": "JavaScript",
+      "stars": 3373,
+      "description": "Interactive framework for learning and reinforcement through gamified web environments.",
+      "use_case": "Accelerates agent interaction learning and synthetic task generation in web browser contexts.",
+      "url": "https://github.com/HKUDS/Game-Anything",
       "is_new_today": true
-    },
-    {
-      "repo_name": "openai/mcpfs",
-      "language": "Rust",
-      "stars": 2860,
-      "description": "MCP Filesystem Tools",
-      "use_case": "Standardized file system operations server for Model Context Protocol agents.",
-      "url": "https://github.com/openai/mcpfs",
-      "is_new_today": false
-    },
-    {
-      "repo_name": "mxhm11cr/WSM",
-      "language": "C++",
-      "stars": 4861,
-      "description": "Run macOS applications on your Windows desktop with background runtime and integrated windowing.",
-      "use_case": "Cross-OS desktop integration and execution environment for desktop engineers.",
-      "url": "https://github.com/mxhm11cr/WSM",
-      "is_new_today": false
     }
   ],
   "tech_news": [
     {
-      "headline": "Hardware design rules you should never break",
-      "source": "Predictable Designs",
-      "analysis": "Comprehensive review of fundamental physical design constraints, board layouts, and power delivery guidelines for hardware engineering teams.",
-      "score": 441,
-      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+      "headline": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "source": "Openwall Security",
+      "analysis": "A critical Linux kernel flaw exposes multi-tenant servers and containerized platforms to port hijacking and local traffic manipulation by non-root users.",
+      "score": 704,
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
       "is_new_today": true
     },
     {
-      "headline": "RCE Exploit in TeamViewer",
-      "source": "TeamViewer Trust Center",
-      "analysis": "Security bulletin details Remote Code Execution vulnerability in remote access software, necessitating rapid updates across deployed enterprise clients.",
-      "score": 303,
-      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-      "is_new_today": true
-    },
-    {
-      "headline": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
-      "source": "WasmDroid",
-      "analysis": "Demonstrates full OS kernel and environment execution inside web browsers via WASM compilation, expanding browser-as-a-runtime capabilities.",
-      "score": 156,
-      "url": "https://wasmdroid.dev/",
-      "is_new_today": true
-    },
-    {
-      "headline": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-      "source": "Vitalik Buterin Blog",
-      "analysis": "Explores mathematical breakthroughs in algorithmic multiplication scaling below traditional n-log-n constraints with implications for cryptographic and neural computation.",
-      "score": 145,
-      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "headline": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "source": "Hacker News / Social",
+      "analysis": "Potentially momentous pure mathematics announcement claiming resolution of long-standing number theory conjectures.",
+      "score": 519,
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
       "is_new_today": true
     }
   ]
