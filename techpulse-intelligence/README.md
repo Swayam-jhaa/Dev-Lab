@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-07 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-08 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
 > **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- NEW: Enterprise cloud and identity platforms face critical advisories in Microsoft Azure APIM (CVE-2026-139934) and PingIDM (CVE-2026-80325, CVE-2026-80326), requiring urgent patch triage and secrets rotation.
-- NEW: Research highlights systemic cross-context disclosure risks in self-evolving AI agents, where saved memory procedures inadvertently grant ambient authority across tenant boundaries.
-- NEW: Rust-based MCP tooling takes center stage with sculta (12.3k stars), providing a 1.2 MB headless 3D engine for AI agent workflows.
+- New Microsoft Exchange Server XSS vulnerability (CVE-2026-145693) allows unauthenticated OWA session hijacking via malicious emails (New Today).
+- Ping Identity PingIDM flaw CVE-2026-80325 exhibits a high exploit probability with an EPSS score of 32.44% (98.38th percentile).
+- Qwen released Qwen4-35B-A3B alongside Amazon's Ergo, driving open-weights multimodal and text generation capabilities (New Today).
 
-👉 **[Read Full Daily Intelligence Report (2026-12-07)](reports/2026/12/2026-12-07.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-08)](reports/2026/12/2026-12-08.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
