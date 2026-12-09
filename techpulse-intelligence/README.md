@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-08 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-09 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
 > **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- New Microsoft Exchange Server XSS vulnerability (CVE-2026-145693) allows unauthenticated OWA session hijacking via malicious emails (New Today).
-- Ping Identity PingIDM flaw CVE-2026-80325 exhibits a high exploit probability with an EPSS score of 32.44% (98.38th percentile).
-- Qwen released Qwen4-35B-A3B alongside Amazon's Ergo, driving open-weights multimodal and text generation capabilities (New Today).
+- Microsoft .NET Framework faces a critical unauthenticated code injection flaw (CVE-2026-142748) with an EPSS exploit probability of 9.18% (95.5th percentile).
+- Cisco Secure Email Gateway (CVE-2026-131530) and F5 BIG-IP APM (CVE-2026-145717) surfaced unauthenticated remote code execution vulnerabilities in core components.
+- Qwen4-35B-A3B open-weights vision-language suite dominated open-source AI adoption with GGUF downloads surpassing 19 million.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-08)](reports/2026/12/2026-12-08.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-09)](reports/2026/12/2026-12-09.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
