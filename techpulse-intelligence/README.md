@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-09 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-10 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
 > **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- Microsoft .NET Framework faces a critical unauthenticated code injection flaw (CVE-2026-142748) with an EPSS exploit probability of 9.18% (95.5th percentile).
-- Cisco Secure Email Gateway (CVE-2026-131530) and F5 BIG-IP APM (CVE-2026-145717) surfaced unauthenticated remote code execution vulnerabilities in core components.
-- Qwen4-35B-A3B open-weights vision-language suite dominated open-source AI adoption with GGUF downloads surpassing 19 million.
+- JetBrains TeamCity vulnerability (CVE-2026-136858) allows unauthenticated build agent takeover and pipeline supply chain tampering.
+- Fortinet FortiAnalyzer and FortiManager (CVE-2026-147577) permit remote unauthenticated administrative command execution via HTTP/HTTPS requests.
+- Unsloth's Qwen4-35B-A3B GGUF quantization sees massive developer uptake with over 22 million downloads.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-09)](reports/2026/12/2026-12-09.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-10)](reports/2026/12/2026-12-10.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
