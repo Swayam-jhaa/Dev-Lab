@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-10",
+    "threat_level": "HIGH",
+    "yesterday_threat_level": "HIGH",
+    "top_epss": 0.0166,
+    "summary": "The global cyber threat climate remains at HIGH today, driven by critical authorization and remote code execution vulnerabilities across CI/CD environments and core enterprise network management platf...",
+    "cves_count": 5,
+    "ai_count": 4,
+    "tools_count": 3,
+    "news_count": 3,
+    "json_path": "data/2026/12/2026-12-10.json",
+    "md_path": "reports/2026/12/2026-12-10.md"
+  },
+  {
     "date": "2026-12-09",
     "threat_level": "HIGH",
     "yesterday_threat_level": "HIGH",
