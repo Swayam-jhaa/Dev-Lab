@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-11",
+    "threat_level": "HIGH",
+    "yesterday_threat_level": "HIGH",
+    "top_epss": 0.1079,
+    "summary": "The enterprise cyber threat climate remains at HIGH today, holding steady day-over-day due to significant remote access and supply chain exposures across major platforms. Microsoft issued an out-of-ba...",
+    "cves_count": 5,
+    "ai_count": 4,
+    "tools_count": 4,
+    "news_count": 4,
+    "json_path": "data/2026/12/2026-12-11.json",
+    "md_path": "reports/2026/12/2026-12-11.md"
+  },
+  {
     "date": "2026-12-10",
     "threat_level": "HIGH",
     "yesterday_threat_level": "HIGH",

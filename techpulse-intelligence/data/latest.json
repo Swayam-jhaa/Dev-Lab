@@ -1,28 +1,41 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "threat_level": "HIGH",
   "yesterday_threat_level": "HIGH",
-  "executive_summary": "The global cyber threat climate remains at HIGH today, driven by critical authorization and remote code execution vulnerabilities across CI/CD environments and core enterprise network management platforms. Leading today's security alerts is JetBrains TeamCity (CVE-2026-136858, EPSS 1.66%, 77.8th percentile), where an authorization bypass during build-agent registration allows unauthenticated remote attackers to hijack agents, steal secrets, and poison build artifacts. Concurrently, Fortinet FortiAnalyzer and FortiManager (CVE-2026-147577, EPSS 0.99%) suffer from improper authentication permitting unauthenticated administrative command execution, while Palo Alto PAN-OS (CVE-2026-0342) and the Linux Kernel (CVE-2026-52910) expose SAML signature DoS and BPF reuseport root escalation risks respectively. Security teams must prioritize immediate patching per CISA BOD 26-04 guidance.\n\nIn artificial intelligence research and model deployments, ecosystem adoption has surged around Qwen4-35B-A3B quantized variants, with Unsloth's GGUF release surpassing 22 million downloads. Research developments highlight security vulnerabilities in video-generative world models through 'Behavioral Hijacking of World Models,' showing how subtle input perturbations can deviate model behavior. Furthermore, architectural advancements in long-term AI memory are demonstrated by 'post-graph-rag,' which introduces continuous-time decaying signals and self-auditing ontologies directly inside PostgreSQL to prevent stiteness and destructive graph updates in enterprise RAG architectures.\n\nDeveloper tooling velocity and tech industry news are highlighted by cross-platform runtime projects and cloud governance friction. The open-source project iDroid (tiann/iDroid) gained significant attention for running iOS environments on Android devices. In infrastructure news, Cloudflare's mandatory withdrawal of its 1.1.1.1 resolver service from Belgium highlights ongoing regulatory and jurisdictional pressures on global DNS providers, while an automated fee glitch in GitHub Sponsors sparked discussions regarding platform payment processing integrity.",
+  "executive_summary": "The enterprise cyber threat climate remains at HIGH today, holding steady day-over-day due to significant remote access and supply chain exposures across major platforms. Microsoft issued an out-of-band security advisory for a path equivalence vulnerability in Windows IIS (CVE-2026-105519), exhibiting an EPSS score of 9.48% (95.7th percentile), which enables unauthenticated code execution when ASP.NET Forms authentication is used. This critical release compounds elevated risks from JetBrains TeamCity authorization bypass (CVE-2026-136858, EPSS 10.79%, 96.1st percentile) and authentication bypasses in Fortinet FortiAnalyzer/FortiManager (CVE-2026-147577). Security teams must prioritize out-of-band patching and enforce CISA BOD 26-04 triage guidelines across critical endpoints.\n\nIn artificial intelligence, open-weights momentum is led by the release of Qwen/Qwen4-35B-A3B, a multimodal vision-language model that garnered immediate community adoption and rapid GGUF quantization. Research literature introduced key optimizations for agent memory and alignment, including EffiMem's compression-conditioned cache allocation for long-horizon agent decisions and foundational studies on preventing 'principle forgetting' in recursive self-play models. Additionally, new diagnostics exposed how video world models exploit codec artifacts to simulate time direction, driving architectural shifts toward causal teacher distillation.\n\nDeveloper tooling velocity reflects an expanding demand for local AI deployment and open-source infrastructure governance. The newly surfaced tool '51bodila/all-uncensored-ai' automates local hardware profiling and tuned Ollama installations for private offline LLMs. Meanwhile, major policy and market developments dominated tech news, highlighted by intense developer pushback against proposed LLM regulatory frameworks under the TRACE Act, OpenAI's announcement of GPT-6.3 Astra, and reports of DeepSeek targeting a $250 billion IPO filing early next year.",
   "key_takeaways": [
-    "JetBrains TeamCity vulnerability (CVE-2026-136858) allows unauthenticated build agent takeover and pipeline supply chain tampering.",
-    "Fortinet FortiAnalyzer and FortiManager (CVE-2026-147577) permit remote unauthenticated administrative command execution via HTTP/HTTPS requests.",
-    "Unsloth's Qwen4-35B-A3B GGUF quantization sees massive developer uptake with over 22 million downloads.",
-    "Cloudflare forced to withdraw 1.1.1.1 public DNS resolver service in Belgium due to local regulatory enforcement.",
-    "Open-source tool iDroid emerges, enabling iOS execution inside Android runtime environments."
+    "New Out-of-Band Vulnerability: Microsoft released an urgent patch for CVE-2026-105519 in Windows IIS, preventing network-based unauthenticated code execution (EPSS 9.48%).",
+    "Open-Weights Milestone: Alibaba released Qwen4-35B-A3B, sparking rapid adoption and quantized local inference deployments across Hugging Face.",
+    "Policy & Open AI Debates: Community scrutiny surged regarding the proposed TRACE Act and its implications for open-source AI model distribution.",
+    "Local AI Deployment Velocity: Newly surfaced utility '51bodila/all-uncensored-ai' simplifies hardware inspection, model selection, and local Ollama tuning for offline private inference."
   ],
   "cves": [
+    {
+      "id": "CVE-2026-105519",
+      "vendor": "Microsoft",
+      "product": "Windows",
+      "title": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": true,
+      "epss_score": 0.09476,
+      "epss_percentile": 0.95683,
+      "is_new_today": true,
+      "description": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network when ASP.NET Forms authentication and configuration-based access restrictions are configured.",
+      "remediation": "Apply the out-of-band security update provided by Microsoft in accordance with vendor guidance and CISA BOD 26-04 directive directives.",
+      "source_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519"
+    },
     {
       "id": "CVE-2026-136858",
       "vendor": "JetBrains",
       "product": "TeamCity",
       "title": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
       "severity": "HIGH",
-      "is_actively_exploited": false,
-      "epss_score": 0.01662,
-      "epss_percentile": 0.77767,
-      "is_new_today": true,
-      "description": "An authorization bypass in JetBrains TeamCity On-Premises build-agent registration allows an unauthenticated remote attacker to impersonate build agents, intercept builds, access secrets, and alter artifacts.",
-      "remediation": "Apply vendor updates for TeamCity On-Premises immediately and follow CISA BOD 26-04 guidelines.",
+      "is_actively_exploited": true,
+      "epss_score": 0.10789,
+      "epss_percentile": 0.96078,
+      "is_new_today": false,
+      "description": "JetBrains TeamCity On-Premises contains an authorization bypass vulnerability in build-agent registration allowing an unauthenticated remote attacker to impersonate build agents, access build secrets, and tamper with build artifacts.",
+      "remediation": "Upgrade TeamCity On-Premises installations immediately and follow CISA BOD 26-04 triage guidelines.",
       "source_url": "https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858"
     },
     {
@@ -32,11 +45,11 @@
       "title": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
       "severity": "HIGH",
       "is_actively_exploited": false,
-      "epss_score": 0.00991,
-      "epss_percentile": 0.64033,
-      "is_new_today": true,
-      "description": "Improper authentication allows unauthenticated remote attackers to execute administrative commands on FortiAnalyzer and FortiManager devices via crafted HTTP or HTTPS requests.",
-      "remediation": "Update affected FortiAnalyzer and FortiManager instances to fixed firmware releases per Fortinet advisory FG-IR-26-290.",
+      "epss_score": 0.04002,
+      "epss_percentile": 0.91046,
+      "is_new_today": false,
+      "description": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability permitting unauthenticated attackers to execute administrative commands via crafted HTTP/HTTPS requests.",
+      "remediation": "Apply vendor mitigation patches for FortiAnalyzer and FortiManager per FortiGuard advisory FG-IR-26-290.",
       "source_url": "https://www.fortiguard.com/psirt/FG-IR-26-290"
     },
     {
@@ -46,11 +59,11 @@
       "title": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
       "severity": "HIGH",
       "is_actively_exploited": false,
-      "epss_score": 0.00426,
-      "epss_percentile": 0.38758,
-      "is_new_today": true,
-      "description": "Improper cryptographic signature verification in PAN-OS SAML authentication allows unauthenticated attackers to cause a denial of service or trigger unauthorized requests to internal services.",
-      "remediation": "Upgrade PAN-OS software to patched releases specified in Palo Alto security advisory.",
+      "epss_score": 0.01611,
+      "epss_percentile": 0.77164,
+      "is_new_today": false,
+      "description": "PAN-OS contains an improper cryptographic signature verification flaw in SAML authentication, enabling unauthenticated denial of service or unauthorized internal service requests.",
+      "remediation": "Apply vendor patches issued by Palo Alto Networks for affected PAN-OS versions.",
       "source_url": "https://security.paloaltonetworks.com/CVE-2026-0342"
     },
     {
@@ -60,118 +73,121 @@
       "title": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
       "severity": "HIGH",
       "is_actively_exploited": false,
-      "epss_score": 0.01474,
-      "epss_percentile": 0.74997,
-      "is_new_today": true,
-      "description": "Improper input validation when rendering crafted Click to WhatsApp ad-reply messages can allow an attacker to obtain the target device's IP information via attacker-controlled media URLs.",
-      "remediation": "Update WhatsApp application on mobile devices to the latest official release.",
+      "epss_score": 0.01586,
+      "epss_percentile": 0.76825,
+      "is_new_today": false,
+      "description": "WhatsApp contains an input validation vulnerability where rendering crafted ad-reply messages from attacker-controlled URLs could leak target IP address information.",
+      "remediation": "Update Meta WhatsApp client software to the latest published release.",
       "source_url": "https://www.whatsapp.com/security/advisories/2026"
-    },
-    {
-      "id": "CVE-2026-52910",
-      "vendor": "Linux",
-      "product": "Kernel",
-      "title": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
-      "severity": "HIGH",
-      "is_actively_exploited": false,
-      "epss_score": 0.00407,
-      "epss_percentile": 0.37046,
-      "is_new_today": true,
-      "description": "A race condition in the Linux Kernel BPF reuseport mechanism during cBPF program detachment leads to use-after-free and potential local privilege escalation to root.",
-      "remediation": "Update Linux kernel image to stable commit 08264d5bba0bdd3a79bc2984fee09286aba0c4eb or newer.",
-      "source_url": "https://git.kernel.org/stable/c/08264d5bba0bdd3a79bc2984fee09286aba0c4eb"
     }
   ],
   "ai_breakthroughs": [
     {
-      "title": "unsloth/Qwen4-35B-A3B-GGUF",
+      "title": "Qwen4-35B-A3B Model Release",
       "category": "MODEL_RELEASE",
-      "summary": "High-efficiency GGUF quantization of Qwen4-35B-A3B multimodal model optimized for local consumer hardware inference.",
-      "why_it_matters": "Enables local execution of advanced vision-language models with dramatically reduced VRAM requirements.",
-      "upvotes_or_likes": 3154,
-      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "summary": "Alibaba released Qwen4-35B-A3B, an open-weights image-text-to-text multimodal model featuring state-of-the-art vision-language capabilities.",
+      "why_it_matters": "Provides developers with a highly capable open-weights multimodal base model suitable for edge, local, and enterprise multimodal agent deployment.",
+      "upvotes_or_likes": 8479,
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "is_new_today": true
     },
     {
-      "title": "Behavioral Hijacking of World Models",
+      "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
       "category": "RESEARCH_PAPER",
-      "summary": "Demonstrates targeted adversarial attacks on video-generative world models where imperceptible initial observation perturbations manipulate generated future sequences.",
-      "why_it_matters": "Highlights critical security vulnerabilities in generative AI agents and autonomous simulation models relying on physical world predictions.",
-      "upvotes_or_likes": 6,
-      "url": "https://huggingface.co/papers/2612.04135",
-      "is_new_today": true
-    },
-    {
-      "title": "Living, Governed Agent Memory in PostgreSQL (post-graph-rag)",
-      "category": "RESEARCH_PAPER",
-      "summary": "Introduces continuous-time decaying signals and self-auditing ontologies in PostgreSQL to manage stiteness and structural drift in graph RAG systems.",
-      "why_it_matters": "Solves destructive overwrites and temporal degradation in enterprise LLM agent memory architectures.",
+      "summary": "EffiMem introduces compression-conditioned visual adaptation and loss-guided memory allocation to reduce context KV cache costs for long-horizon visual agents.",
+      "why_it_matters": "Drastically slashes inference latency and compute overhead for autonomous agents relying on extensive past visual history.",
       "upvotes_or_likes": 1,
-      "url": "https://huggingface.co/papers/2612.14093",
+      "url": "https://huggingface.co/papers/2612.08451",
       "is_new_today": true
     },
     {
-      "title": "Palimpsest: Spatial Belief Improvement through Self-Evolving Agents",
+      "title": "Preserving Task Principles in Recursive Self-Play",
       "category": "RESEARCH_PAPER",
-      "summary": "Proposes an agent framework that constructs an executable spatial world linking entities and geometry to video observations prior to question processing.",
-      "why_it_matters": "Significantly improves spatial reasoning accuracy over multi-view video streams.",
+      "summary": "Investigates 'principle forgetting' in recursive self-play models, proposing algorithmic constraints to ensure models maintain reasoning rules while expanding performance.",
+      "why_it_matters": "Ensures self-improving LLMs remain aligned with core safety and logical principles during autonomous curriculum training.",
       "upvotes_or_likes": 1,
-      "url": "https://huggingface.co/papers/2611.40627",
+      "url": "https://huggingface.co/papers/2612.14114",
+      "is_new_today": true
+    },
+    {
+      "title": "Video and World Models Should Understand the Arrow of Time",
+      "category": "RESEARCH_PAPER",
+      "summary": "Reveals that video world models often rely on asymmetric video codec artifacts rather than physical time understanding, proposing the COCOCHAOS benchmark.",
+      "why_it_matters": "Exposes evaluation loopholes in physical simulation models, pushing the industry toward genuine physical reasoning rather than compression shortcut exploitation.",
+      "upvotes_or_likes": 4,
+      "url": "https://huggingface.co/papers/2612.17284",
       "is_new_today": true
     }
   ],
   "trending_tools": [
     {
+      "repo_name": "51bodila/all-uncensored-ai",
+      "language": "Python",
+      "stars": 4744,
+      "description": "Automated script that assesses device specs, selects the optimal ranked AI model, and configures Ollama for private offline execution.",
+      "use_case": "Simplifies end-to-end local LLM deployment for privacy-focused developers and edge hardware setups.",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "is_new_today": true
+    },
+    {
+      "repo_name": "larpcity/larp",
+      "language": "HLSL",
+      "stars": 16033,
+      "description": "LarpCity main repository containing high-performance HLSL shader and graphics rendering utilities.",
+      "use_case": "Advanced real-time graphics rendering and custom shader pipelines.",
+      "url": "https://github.com/larpcity/larp",
+      "is_new_today": true
+    },
+    {
       "repo_name": "tiann/iDroid",
       "language": "C++",
-      "stars": 4415,
-      "description": "Containerized runtime environment designed to run iOS applications directly on Android.",
-      "use_case": "Cross-platform mobile application development, testing, and runtime research.",
+      "stars": 7836,
+      "description": "Application wrapper providing iOS runtime behavior within target environments.",
+      "use_case": "Cross-platform application simulation and mobile app testing.",
       "url": "https://github.com/tiann/iDroid",
-      "is_new_today": true
+      "is_new_today": false
     },
     {
       "repo_name": "HKUDS/Game-Anything",
       "language": "JavaScript",
-      "stars": 5717,
-      "description": "Interactive framework combining gaming mechanics with domain learning.",
-      "use_case": "Gamified educational and AI agent training environments.",
+      "stars": 6197,
+      "description": "Interactive platform connecting gameplay mechanics with reinforcement learning and educational tasks.",
+      "use_case": "Gamified agent evaluation and reinforcement learning research.",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "is_new_today": true
-    },
-    {
-      "repo_name": "RitOnchain/awesome-claude-trading",
-      "language": "Python",
-      "stars": 4176,
-      "description": "Curated collection of trading strategies and resources built around Claude AI capabilities.",
-      "use_case": "Algorithmic trading integration with large language models.",
-      "url": "https://github.com/RitOnchain/awesome-claude-trading",
       "is_new_today": false
     }
   ],
   "tech_news": [
     {
-      "headline": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-      "source": "Cloudflare Blog",
-      "analysis": "Highlights growing national regulatory compliance mandates impacting global public DNS resolution infrastructure.",
-      "score": 915,
-      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "headline": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "source": "Hacker News / Substack",
+      "analysis": "Highlights growing policy tension between commercial frontier labs advocating safety regulations and open-weight AI developers facing potential distribution constraints.",
+      "score": 1570,
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
       "is_new_today": true
     },
     {
-      "headline": "GitHub Sponsors took a $1k fee on a $1k donation",
-      "source": "Hacker News",
-      "analysis": "Exposes edge-case fee calculation errors in developer platform monetization pipelines, triggering community scrutiny.",
-      "score": 2605,
-      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "headline": "OpenFace – A permanent archive for open-source AI models",
+      "source": "Tech Press",
+      "analysis": "Provides decentralized and immutable archiving infrastructure for open-source AI weights to mitigate model removal and regulatory take-downs.",
+      "score": 753,
+      "url": "https://openface.co/",
       "is_new_today": true
     },
     {
-      "headline": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
-      "source": "Tech News",
-      "analysis": "Signals accelerating user migration toward decentralized and privacy-centric social networks in Europe.",
-      "score": 754,
-      "url": "https://maccus.fr/en/theta-danish-social-network/",
+      "headline": "GPT-6.3 Astra",
+      "source": "OpenAI Blog",
+      "analysis": "Announces OpenAI's latest model iteration, focusing on multi-modal reasoning capabilities and real-time execution speeds.",
+      "score": 589,
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "is_new_today": true
+    },
+    {
+      "headline": "DeepSeek weighs $250B IPO, filing by February",
+      "source": "Reuters",
+      "analysis": "Signals massive capital growth and institutional validation for competitive open-weights LLM providers in global financial markets.",
+      "score": 417,
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
       "is_new_today": true
     }
   ]
