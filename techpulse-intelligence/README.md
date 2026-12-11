@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-10 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-11 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
 > **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- JetBrains TeamCity vulnerability (CVE-2026-136858) allows unauthenticated build agent takeover and pipeline supply chain tampering.
-- Fortinet FortiAnalyzer and FortiManager (CVE-2026-147577) permit remote unauthenticated administrative command execution via HTTP/HTTPS requests.
-- Unsloth's Qwen4-35B-A3B GGUF quantization sees massive developer uptake with over 22 million downloads.
+- New Out-of-Band Vulnerability: Microsoft released an urgent patch for CVE-2026-105519 in Windows IIS, preventing network-based unauthenticated code execution (EPSS 9.48%).
+- Open-Weights Milestone: Alibaba released Qwen4-35B-A3B, sparking rapid adoption and quantized local inference deployments across Hugging Face.
+- Policy & Open AI Debates: Community scrutiny surged regarding the proposed TRACE Act and its implications for open-source AI model distribution.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-10)](reports/2026/12/2026-12-10.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-11)](reports/2026/12/2026-12-11.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
