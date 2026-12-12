@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-11 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-12 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
 > **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- New Out-of-Band Vulnerability: Microsoft released an urgent patch for CVE-2026-105519 in Windows IIS, preventing network-based unauthenticated code execution (EPSS 9.48%).
-- Open-Weights Milestone: Alibaba released Qwen4-35B-A3B, sparking rapid adoption and quantized local inference deployments across Hugging Face.
-- Policy & Open AI Debates: Community scrutiny surged regarding the proposed TRACE Act and its implications for open-source AI model distribution.
+- Newly surfaced Vite vulnerability (CVE-2026-140097) exposes JavaScript build pipelines to unauthenticated remote code execution via crafted module identifiers.
+- Microsoft Windows IIS path equivalence vulnerability (CVE-2026-105519) presents the highest active risk with a 55.47% EPSS probability score.
+- Qwen4-35B-A3B open-weights multimodal model suite released, garnering millions of downloads across GGUF quantized variants.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-11)](reports/2026/12/2026-12-11.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-12)](reports/2026/12/2026-12-12.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
