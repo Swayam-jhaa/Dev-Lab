@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-12 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-13 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
 > **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- Newly surfaced Vite vulnerability (CVE-2026-140097) exposes JavaScript build pipelines to unauthenticated remote code execution via crafted module identifiers.
-- Microsoft Windows IIS path equivalence vulnerability (CVE-2026-105519) presents the highest active risk with a 55.47% EPSS probability score.
-- Qwen4-35B-A3B open-weights multimodal model suite released, garnering millions of downloads across GGUF quantized variants.
+- Critical Windows IIS RCE (CVE-2026-105519) exhibits an EPSS score of 55.47%, making immediate patching of ASP.NET Forms authentication endpoints an urgent priority.
+- JetBrains TeamCity build-agent auth bypass (CVE-2026-136858) poses severe CI/CD supply chain risks, allowing unauthenticated build agent takeover.
+- The newly surfaced Qwen4-35B-A3B open-weight vision-language model family dominated AI adoption, amassing over 30 million cumulative downloads.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-12)](reports/2026/12/2026-12-12.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-13)](reports/2026/12/2026-12-13.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
