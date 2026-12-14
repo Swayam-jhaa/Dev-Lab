@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-13 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-14 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
 > **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- Critical Windows IIS RCE (CVE-2026-105519) exhibits an EPSS score of 55.47%, making immediate patching of ASP.NET Forms authentication endpoints an urgent priority.
-- JetBrains TeamCity build-agent auth bypass (CVE-2026-136858) poses severe CI/CD supply chain risks, allowing unauthenticated build agent takeover.
-- The newly surfaced Qwen4-35B-A3B open-weight vision-language model family dominated AI adoption, amassing over 30 million cumulative downloads.
+- High exploit probability (55.47% EPSS) identified for Windows IIS path equivalence flaw CVE-2026-105519; urgent patching required for ASP.NET endpoints.
+- JetBrains TeamCity build-agent authorization bypass CVE-2026-136858 poses acute supply chain risks for enterprise deployment pipelines.
+- Alibaba released Qwen4-35B-A3B alongside DeepSeek's DeepSeek-V4.1-Flash-1214, advancing open vision-language model efficiency.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-13)](reports/2026/12/2026-12-13.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-14)](reports/2026/12/2026-12-14.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
