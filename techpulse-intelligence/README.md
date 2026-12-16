@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-14 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-16 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
-> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
+> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 6
 
 ### Highlights
-- High exploit probability (55.47% EPSS) identified for Windows IIS path equivalence flaw CVE-2026-105519; urgent patching required for ASP.NET endpoints.
-- JetBrains TeamCity build-agent authorization bypass CVE-2026-136858 poses acute supply chain risks for enterprise deployment pipelines.
-- Alibaba released Qwen4-35B-A3B alongside DeepSeek's DeepSeek-V4.1-Flash-1214, advancing open vision-language model efficiency.
+- NEW: Broadcom VMware vCenter Server (CVE-2026-123903) carries a 20.7% EPSS score, allowing unauthenticated remote administrative account creation via vmdir.
+- JetBrains TeamCity build-agent takeover vulnerability (CVE-2026-136858) exhibits a critical 68.5% EPSS score, threatening software supply chain security.
+- NEW: ONLYOFFICE Workspace (CVE-2026-142119) allows unauthenticated remote code execution on Linux/Mono deployments via ViewState manipulation.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-14)](reports/2026/12/2026-12-14.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-16)](reports/2026/12/2026-12-16.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---

@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-16",
+    "threat_level": "HIGH",
+    "yesterday_threat_level": "HIGH",
+    "top_epss": 0.685,
+    "summary": "The global cybersecurity threat climate remains at HIGH day-over-day, driven by critical infrastructure vulnerabilities with elevated Exploit Prediction Scoring System (EPSS) scores. Leading the threa...",
+    "cves_count": 5,
+    "ai_count": 6,
+    "tools_count": 5,
+    "news_count": 5,
+    "json_path": "data/2026/12/2026-12-16.json",
+    "md_path": "reports/2026/12/2026-12-16.md"
+  },
+  {
     "date": "2026-12-14",
     "threat_level": "HIGH",
     "yesterday_threat_level": "HIGH",
