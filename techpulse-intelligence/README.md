@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-16 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-17 ![Threat](https://img.shields.io/badge/THREAT-CRITICAL-crimson?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
-> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 5
+> **Threat Assessment**: CRITICAL | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- Critical VMware vCenter Server authentication bypass (CVE-2026-123903) surfaced today with an 85.24% EPSS exploit score, requiring immediate domain controller triage.
-- Public release of unpatched iOS zero-day exploit published following vulnerability disclosure timelines.
-- Fish Audio releases open-weight Automatic Turn Detection model enabling responsive streaming voice agent interactions.
+- CRITICAL ALERT: Next.js middleware authorization bypass (CVE-2025-29927) exhibits an extraordinary EPSS score of 99.23%, indicating near-certain active exploitation in the wild.
+- Apple releases emergency advisories for iOS/macOS kernel driver vulnerabilities (CVE-2022-32793, CVE-2022-26771) enabling local privilege escalation and memory disclosure.
+- Major AI model drops emerge today: DeepSeek releases DeepSeek-V4.1-Flash-1214 alongside Qwen's Qwen4-35B-A3B open-weight multimodal models.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-16)](reports/2026/12/2026-12-16.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-17)](reports/2026/12/2026-12-17.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
