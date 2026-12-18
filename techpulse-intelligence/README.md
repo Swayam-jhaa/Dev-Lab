@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-17 ![Threat](https://img.shields.io/badge/THREAT-CRITICAL-crimson?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-18 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
-> **Threat Assessment**: CRITICAL | **Active CVEs**: 5 | **AI Breakthroughs**: 4
+> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- CRITICAL ALERT: Next.js middleware authorization bypass (CVE-2025-29927) exhibits an extraordinary EPSS score of 99.23%, indicating near-certain active exploitation in the wild.
-- Apple releases emergency advisories for iOS/macOS kernel driver vulnerabilities (CVE-2022-32793, CVE-2022-26771) enabling local privilege escalation and memory disclosure.
-- Major AI model drops emerge today: DeepSeek releases DeepSeek-V4.1-Flash-1214 alongside Qwen's Qwen4-35B-A3B open-weight multimodal models.
+- Global threat climate eases day-over-day from CRITICAL to HIGH, with critical perimeter attention required for Barracuda ESG root command injection (CVE-2026-151754).
+- Newly disclosed identity vulnerability in Ping Identity PingAM (CVE-2026-133146) allows privilege escalation via unhardened self-service registration endpoints.
+- Open-weights ecosystem accelerates with major multimodal drops including Qwen4-35B-A3B, DeepSeek-V4.1-Flash-1214, and the release of Mistral 5 Nano and Flash.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-17)](reports/2026/12/2026-12-17.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-18)](reports/2026/12/2026-12-18.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
