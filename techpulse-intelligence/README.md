@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-18 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-19 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
 > **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- Global threat climate eases day-over-day from CRITICAL to HIGH, with critical perimeter attention required for Barracuda ESG root command injection (CVE-2026-151754).
-- Newly disclosed identity vulnerability in Ping Identity PingAM (CVE-2026-133146) allows privilege escalation via unhardened self-service registration endpoints.
-- Open-weights ecosystem accelerates with major multimodal drops including Qwen4-35B-A3B, DeepSeek-V4.1-Flash-1214, and the release of Mistral 5 Nano and Flash.
+- Mitel MiCollab products face critical unauthenticated OS command injection (CVE-2026-146888) and hard-coded credential vulnerabilities requiring urgent triage.
+- Acronis Backup plugins for cPanel & WHM present local privilege escalation paths via OS command injection (CVE-2026-152079) and authorization flaws.
+- Open-source developers are rapidly building local, model-agnostic alternatives to desktop voice and vision agents (freefall, opensky, DeskDive).
 
-👉 **[Read Full Daily Intelligence Report (2026-12-18)](reports/2026/12/2026-12-18.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-19)](reports/2026/12/2026-12-19.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
