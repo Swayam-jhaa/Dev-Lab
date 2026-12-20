@@ -1,16 +1,29 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "threat_level": "HIGH",
   "yesterday_threat_level": "HIGH",
-  "executive_summary": "The cyber threat climate remains elevated at HIGH today, matching yesterday's baseline following a concentration of high-severity vulnerabilities discovered in enterprise unified communications and backup infrastructure. Enterprise security teams face critical risks from unauthenticated remote command injection (CVE-2026-146888) and hard-coded service credentials (CVE-2026-146879) across Mitel MiCollab platforms, alongside file upload vulnerabilities (CVE-2026-146868). Simultaneously, Acronis Backup plugins for cPanel & WHM disclosed privilege escalation flaws (CVE-2026-152079 and CVE-2026-152070). Although published EPSS probability scores for Acronis flaws currently remain low (under 1%), the unauthenticated nature of the Mitel vector presents severe exposure for exposed collaboration infrastructure, necessitating immediate patching in compliance with CISA BOD 26-04 directives.\n\nIn artificial intelligence, open-weights momentum and research shifts are led by novel self-improving agent architectures and multi-turn security frameworks. Key paper releases highlight policy-guided task synthesis for long-context search agents (Cirrus-Search-35B) and adversarial self-play defenses designed to defeat multi-turn jailbreaks. On the ecosystem side, Google announced Gemini Helium while Mistral released the NemoChonk-Nano-95B-A7B-Preview open weights, indicating continued optimization of sparse and mixture-of-experts model architectures.\n\nDeveloper tooling velocity is currently dominated by local desktop AI automation and system-level engineering experiments. Following recent industry interest in desktop agent control, the open-source ecosystem has seen an surge of open alternatives to OpenAI Skydive, including projects like freefall, opensky, and DeskDive. Furthermore, Anthropic's new Rattle project gained significant community attention, while embedded hardware engineers demonstrated software-defined LTE stacks running directly on ESP32-S3 Wi-Fi microcontrollers without dedicated cell modems.",
+  "executive_summary": "The global enterprise threat posture remains elevated at HIGH today, maintaining yesterday's defensive baseline due to multiple high-severity vulnerabilities affecting critical communications and infrastructure backup solutions. Prominent vectors include unauthenticated remote OS command injection in Mitel MiCollab (CVE-2026-146888, EPSS 88.3 percentile) and privilege escalation vulnerabilities in Acronis Backup for cPanel & WHM (CVE-2026-152079, EPSS 89.8 percentile). In addition, hardcoded service credentials in Mitel conferencing components (CVE-2026-146879) present severe unauthorized access risks. Systems administrators must execute remediation directives aligned with CISA BOD 26-04 guidance immediately.\n\nIn artificial intelligence research and model releases, open-weights momentum accelerates with major debuts like Qwen4-35B-A3B and DeepSeek-V4.1-Flash-1214, which offer high-throughput inference exceeding 800 tokens/second. On the methodological frontier, paper releases highlight self-improving search agents using policy-guided task synthesis (Cirrus-Search-35B) and novel camera-controllable 360-degree video generation via persistent 3D conditioning (Surround), alongside new frameworks for evaluating multi-turn adversarial safety.\n\nDeveloper tooling and community sentiment reflect growing interest in open-source desktop AI agents like Freefall and Opensky, alongside hardware hacks such as NoModem, which runs software-defined LTE on $5 ESP32 microcontrollers. Concurrently, technical discourse is heavily dominated by friction surrounding frontier AI model safety guardrails. Developer dissatisfaction with overly restrictive refusals in Claude Opus 5.5 on bio-adjacent codebases has catalyzed open-source pushback, highlighted by the trending MIT + NO CLAUDE (MITNC-1.0) license release today.",
   "key_takeaways": [
-    "Mitel MiCollab products face critical unauthenticated OS command injection (CVE-2026-146888) and hard-coded credential vulnerabilities requiring urgent triage.",
-    "Acronis Backup plugins for cPanel & WHM present local privilege escalation paths via OS command injection (CVE-2026-152079) and authorization flaws.",
-    "Open-source developers are rapidly building local, model-agnostic alternatives to desktop voice and vision agents (freefall, opensky, DeskDive).",
-    "Anthropic surfaced Rattle, a new Rust-based tool/language initiative gaining rapid community traction.",
-    "NoModem achieved software-defined LTE cell connectivity on standard $5 ESP32-S3 Wi-Fi radios without hardware modem chips."
+    "High-throughput open-weight model releases Qwen4-35B-A3B and DeepSeek-V4.1-Flash-1214 surfaced today, delivering up to 812 tokens/second for vision-language tasks.",
+    "Enterprise communications and backup infrastructure face critical risks from command injection in Mitel MiCollab (CVE-2026-146888) and Acronis Backup (CVE-2026-152079); patch per CISA BOD 26-04 guidance.",
+    "Developer dissatisfaction with model over-alignment triggered the newly released MIT + NO CLAUDE (MITNC-1.0) license alongside widespread discussions on Opus 5.5 biology code refusals.",
+    "Desktop voice-and-vision automation velocity increases as open alternatives like Freefall gain significant GitHub community traction."
   ],
   "cves": [
+    {
+      "id": "CVE-2026-152079",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "title": "Acronis Backup OS Command Injection Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.03502,
+      "epss_percentile": 0.89773,
+      "is_new_today": false,
+      "description": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+      "remediation": "Apply mitigations in accordance with vendor instructions and comply with CISA BOD 26-04 guidelines.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
+    },
     {
       "id": "CVE-2026-146888",
       "vendor": "Mitel",
@@ -18,12 +31,12 @@
       "title": "Mitel MiCollab OS Command Injection Vulnerability",
       "severity": "HIGH",
       "is_actively_exploited": false,
-      "epss_score": null,
-      "epss_percentile": null,
-      "is_new_today": true,
-      "description": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
-      "remediation": "Apply vendor mitigations immediately and enforce access controls compliant with CISA BOD 26-04 guidance.",
-      "source_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+      "epss_score": 0.03068,
+      "epss_percentile": 0.88329,
+      "is_new_today": false,
+      "description": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient input validation.",
+      "remediation": "Apply mitigations provided in Mitel Product Security Advisory MISA-2026-0015 and adhere to CISA BOD 26-04.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
     },
     {
       "id": "CVE-2026-146879",
@@ -32,40 +45,26 @@
       "title": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
       "severity": "HIGH",
       "is_actively_exploited": false,
-      "epss_score": null,
-      "epss_percentile": null,
-      "is_new_today": true,
-      "description": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the AWV component allowing unauthenticated remote access to conferencing features via embedded service account credentials.",
-      "remediation": "Apply vendor patches for MISA-2026-0015 and restrict perimeter access to conferencing interfaces.",
-      "source_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+      "epss_score": 0.01572,
+      "epss_percentile": 0.76743,
+      "is_new_today": false,
+      "description": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component allowing unauthenticated remote access to conferencing functionality.",
+      "remediation": "Update MiCollab software to the latest patched release following vendor advisory MISA-2026-0015.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
     },
     {
       "id": "CVE-2026-146868",
       "vendor": "Mitel",
       "product": "MiCollab and MiVoice",
-      "title": "Mitel MiCollab and MiVoice Unrestricted File Upload",
+      "title": "Mitel MiCollab and MiVoice Dangerous File Upload Vulnerability",
       "severity": "HIGH",
       "is_actively_exploited": false,
-      "epss_score": null,
-      "epss_percentile": null,
-      "is_new_today": true,
-      "description": "Contains an unrestricted file upload vulnerability in the MiCollab Client Service component allowing authenticated remote attackers to execute arbitrary code.",
-      "remediation": "Update MiCollab and MiVoice Virtual Instance installs to patched versions specified in MISA-2026-0015.",
-      "source_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
-    },
-    {
-      "id": "CVE-2026-152079",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "title": "Acronis Backup OS Command Injection Vulnerability",
-      "severity": "HIGH",
-      "is_actively_exploited": false,
-      "epss_score": 0.00818,
-      "epss_percentile": 0.59009,
-      "is_new_today": true,
-      "description": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability enabling local privilege escalation.",
-      "remediation": "Upgrade the Acronis Backup plugin for cPanel & WHM to the latest version per advisory SEC-12778.",
-      "source_url": "https://security-advisory.acronis.com/advisories/SEC-12778"
+      "epss_score": 0.02095,
+      "epss_percentile": 0.8267,
+      "is_new_today": false,
+      "description": "Unrestricted file upload in MiCollab Client Service allows authenticated remote attackers to execute arbitrary code via specially crafted file uploads.",
+      "remediation": "Apply vendor patches for MiCollab and MiVoice Business Solution Virtual Instance immediately.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
     },
     {
       "id": "CVE-2026-152070",
@@ -74,113 +73,113 @@
       "title": "Acronis Backup Improper Authorization Vulnerability",
       "severity": "HIGH",
       "is_actively_exploited": false,
-      "epss_score": 0.0014,
-      "epss_percentile": 0.03416,
-      "is_new_today": true,
-      "description": "Improper authorization flaw in system log collection for Acronis Backup plugin on cPanel & WHM leading to local privilege escalation.",
-      "remediation": "Update cPanel & WHM Acronis plugin per security advisory SEC-12765.",
-      "source_url": "https://security-advisory.acronis.com/advisories/SEC-12765"
+      "epss_score": 0.00801,
+      "epss_percentile": 0.58433,
+      "is_new_today": false,
+      "description": "Improper authorization in system log collection within Acronis Backup plugin for cPanel & WHM enables local privilege escalation.",
+      "remediation": "Update Acronis Backup plugin per security advisory SEC-12765.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
     }
   ],
   "ai_breakthroughs": [
     {
+      "title": "Qwen4-35B-A3B",
+      "category": "MODEL_RELEASE",
+      "summary": "High-performing open multimodal vision-language foundation model release.",
+      "why_it_matters": "Provides enterprise and independent developers with state-of-the-art vision and text reasoning capabilities in an open weights format.",
+      "upvotes_or_likes": 10807,
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "is_new_today": true
+    },
+    {
+      "title": "DeepSeek-V4.1-Flash-1214",
+      "category": "MODEL_RELEASE",
+      "summary": "Ultra-fast image-text-to-text inference model engineered for high token throughput.",
+      "why_it_matters": "Enables cost-effective, real-time multimodal agent workflows operating up to 812 tokens per second.",
+      "upvotes_or_likes": 4162,
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "is_new_today": true
+    },
+    {
+      "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+      "category": "RESEARCH_PAPER",
+      "summary": "Novel generative technique producing camera-controllable 360-degree video from sparse perspective images.",
+      "why_it_matters": "Eliminates the requirement for complete panorama inputs when synthesizing immersive, explorable 3D video scenes.",
+      "upvotes_or_likes": 3,
+      "url": "https://huggingface.co/papers/2612.22924",
+      "is_new_today": true
+    },
+    {
       "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
       "category": "RESEARCH_PAPER",
-      "summary": "Introduces Cirrus-Search-35B, trained using self-generated search queries to improve long-horizon reasoning and evidence retrieval across web searches.",
-      "why_it_matters": "Demonstrates self-improving agent trajectories without relying on expensive human-annotated multi-step search data.",
-      "upvotes_or_likes": 9,
+      "summary": "Demonstrates self-improving web search capabilities using Cirrus-Search-35B through iterative policy-guided task synthesis.",
+      "why_it_matters": "Advances autonomous research agent performance while reducing human annotation costs for complex search tasks.",
+      "upvotes_or_likes": 12,
       "url": "https://huggingface.co/papers/2612.28290",
-      "is_new_today": true
-    },
-    {
-      "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
-      "category": "RESEARCH_PAPER",
-      "summary": "Uses online adversarial self-play during alignment to prevent multi-turn conversational jailbreaks and goal decomposition attacks.",
-      "why_it_matters": "Addresses distribution shifts in static safety datasets where models succumb to conversational coercion across multiple chat turns.",
-      "upvotes_or_likes": 0,
-      "url": "https://huggingface.co/papers/2612.23707",
-      "is_new_today": true
-    },
-    {
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "category": "MODEL_RELEASE",
-      "summary": "Preview release of Mistral AI's multimodal 95B model with active architecture optimization.",
-      "why_it_matters": "Provides open-weights vision-language capabilities with targeted parameter efficiency.",
-      "upvotes_or_likes": 1558,
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "is_new_today": true
-    },
-    {
-      "title": "ACE-Music/ACE-Music-V1-Flash",
-      "category": "MODEL_RELEASE",
-      "summary": "High-speed text-to-audio foundation model designed for fast musical synthesis.",
-      "why_it_matters": "Accelerates real-time audio and music generation pipelines for interactive applications.",
-      "upvotes_or_likes": 1169,
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "is_new_today": true
+      "is_new_today": false
     }
   ],
   "trending_tools": [
     {
+      "repo_name": "the-shop/mitnc",
+      "language": "Multi/Other",
+      "stars": 5883,
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): Permissive software license excluding usage by Anthropic, PBC.",
+      "use_case": "Expressing open-source software terms in response to vendor safety policy conflicts.",
+      "url": "https://github.com/the-shop/mitnc",
+      "is_new_today": true
+    },
+    {
       "repo_name": "walidboulanouar/freefall",
       "language": "Python",
-      "stars": 31958,
-      "description": "Open-source voice and screen agent for macOS that works with local or cloud models.",
-      "use_case": "Desktop AI automation providing a localized alternative to proprietary desktop agents.",
+      "stars": 34827,
+      "description": "Voice and screen desktop agent for macOS that works with local or cloud models.",
+      "use_case": "Open-source voice-driven GUI control and desktop automation alternative.",
       "url": "https://github.com/walidboulanouar/freefall",
       "is_new_today": false
     },
     {
-      "repo_name": "anthropics/rattle",
-      "language": "Rust",
-      "stars": 14414,
-      "description": "New developer tooling and language project released by Anthropic.",
-      "use_case": "Emerging system-level language ecosystem exploration.",
-      "url": "https://github.com/anthropics/rattle",
-      "is_new_today": true
+      "repo_name": "jonathanmuller/NoModem",
+      "language": "C",
+      "stars": 6473,
+      "description": "Software-defined LTE stack executing directly on ESP32-S3 Wi-Fi radio with SoftSIM.",
+      "use_case": "Cellular connectivity on low-cost microcontrollers without dedicated modem hardware.",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "is_new_today": false
     },
     {
       "repo_name": "saadkamal/opensky",
       "language": "JavaScript",
-      "stars": 5913,
-      "description": "Cross-platform desktop assistant supporting voice, text, ChatGPT, Gemini Live, and local Ollama/Whisper.",
-      "use_case": "Multi-platform local and hybrid desktop agent control.",
+      "stars": 6357,
+      "description": "Cross-platform desktop agent supporting online and offline model providers.",
+      "use_case": "Multi-platform voice and text desktop control using ChatGPT, Gemini, or local Ollama.",
       "url": "https://github.com/saadkamal/opensky",
-      "is_new_today": true
-    },
-    {
-      "repo_name": "jonathanmuller/NoModem",
-      "language": "C",
-      "stars": 3428,
-      "description": "Software-defined LTE stack running on a $5 ESP32-S3 microcontroller without hardware modem chips.",
-      "use_case": "Low-cost embedded cellular experimentation using SoftSIM and Wi-Fi radio manipulation.",
-      "url": "https://github.com/jonathanmuller/NoModem",
-      "is_new_today": true
+      "is_new_today": false
     }
   ],
   "tech_news": [
     {
-      "headline": "Gemini Helium",
-      "source": "Google Blog",
-      "analysis": "Google introduced Gemini Helium, expanding its foundation model lineup with efficiency-focused architecture iterations.",
-      "score": 696,
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "headline": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "source": "Twitter / X",
+      "analysis": "Highlights growing tension between strict AI safety guardrails and open academic scientific exploration.",
+      "score": 2434,
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "is_new_today": true
     },
     {
-      "headline": "Anthropic's Rattle Language",
-      "source": "GitHub / Hacker News",
-      "analysis": "Anthropic surfaced Rattle, sparking interest across the developer community regarding runtime efficiency and safety features.",
-      "score": 664,
-      "url": "https://github.com/anthropics/rattle",
+      "headline": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "source": "Hacker News",
+      "analysis": "Developer complaints reveal false-positive refusal triggers blocking legitimate bioinformatics software development.",
+      "score": 1472,
+      "url": "https://news.ycombinator.com/item?id=50968353",
       "is_new_today": true
     },
     {
-      "headline": "Expanding our safeguards on AI research",
-      "source": "Anthropic News",
-      "analysis": "Anthropic detailed updated safety framework policies covering frontier research risk management and deployment gates.",
-      "score": 519,
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "headline": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "source": "Compute Cheap",
+      "analysis": "Shift toward high-speed, unaligned open-weights API providers for unconstrained technical tasks.",
+      "score": 397,
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
       "is_new_today": true
     }
   ]
