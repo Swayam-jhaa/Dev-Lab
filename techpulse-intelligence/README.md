@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-20 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-21 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
-> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
+> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 3
 
 ### Highlights
-- High-throughput open-weight model releases Qwen4-35B-A3B and DeepSeek-V4.1-Flash-1214 surfaced today, delivering up to 812 tokens/second for vision-language tasks.
-- Enterprise communications and backup infrastructure face critical risks from command injection in Mitel MiCollab (CVE-2026-146888) and Acronis Backup (CVE-2026-152079); patch per CISA BOD 26-04 guidance.
-- Developer dissatisfaction with model over-alignment triggered the newly released MIT + NO CLAUDE (MITNC-1.0) license alongside widespread discussions on Opus 5.5 biology code refusals.
+- Immediate remediation required for Mitel MiCollab (CVE-2026-146888) and Acronis Backup (CVE-2026-152079) due to high EPSS scores and active command injection risks.
+- Weight-averaging techniques in LLMs are shown to cause significant 'selective forgetting,' with some models losing up to 49% of exclusive knowledge during merging.
+- New AI safety research (CoTWatch) introduces activation oracles as a viable method for monitoring reasoning traces for potentially dangerous outputs.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-20)](reports/2026/12/2026-12-20.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-21)](reports/2026/12/2026-12-21.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
