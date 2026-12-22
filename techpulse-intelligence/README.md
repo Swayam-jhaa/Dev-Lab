@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-21 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-22 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
 > **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 3
 
 ### Highlights
-- Immediate remediation required for Mitel MiCollab (CVE-2026-146888) and Acronis Backup (CVE-2026-152079) due to high EPSS scores and active command injection risks.
-- Weight-averaging techniques in LLMs are shown to cause significant 'selective forgetting,' with some models losing up to 49% of exclusive knowledge during merging.
-- New AI safety research (CoTWatch) introduces activation oracles as a viable method for monitoring reasoning traces for potentially dangerous outputs.
+- High-risk OS command injection vulnerabilities in Mitel MiCollab and Acronis Backup require immediate patching to mitigate remote exploitation.
+- New AI model releases from DeepSeek and Mistral continue to push the boundaries of inference efficiency and multimodal performance.
+- The 'MITNC' license represents a significant shift in open-source licensing strategies aimed at restricting specific AI competitors.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-21)](reports/2026/12/2026-12-21.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-22)](reports/2026/12/2026-12-22.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---

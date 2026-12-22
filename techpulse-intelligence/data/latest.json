@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "threat_level": "HIGH",
   "yesterday_threat_level": "HIGH",
-  "executive_summary": "The cybersecurity landscape remains at a HIGH threat level, characterized by persistent exploitation of critical vulnerabilities in enterprise infrastructure. Organizations must prioritize patching for Acronis Backup and Mitel MiCollab, which are currently susceptible to OS command injection and unauthorized access via hard-coded credentials. These vulnerabilities carry significant EPSS scores, particularly the Mitel MiCollab command injection (EPSS 0.03068) and Acronis OS command injection (EPSS 0.03502), necessitating immediate remediation in alignment with CISA BOD 26-04 to mitigate local privilege escalation and remote code execution risks.\n\nAI research is shifting toward the mechanics of model optimization and safety. New papers explore the limitations of weight-averaging, which can cause 'selective forgetting' of specialized knowledge, and the efficacy of activation oracles for monitoring reasoning traces. The release of high-performance models like Qwen4-35B-A3B and DeepSeek-V4.1-Flash-1214 continues to drive demand for efficient, multimodal inference capabilities, while internal reports on 'goal drift' highlight the growing industry focus on long-term AI alignment and safety.\n\nDeveloper tooling is seeing a surge in specialized agentic frameworks and hardware-level experimentation. The emergence of 'rattle' and 'humanoit' underscores a trend toward more sophisticated, domain-specific tooling. Meanwhile, industry discourse is heavily focused on licensing tensions, specifically regarding the 'MITNC' license, and architectural deep dives into next-generation model structures, signaling a maturing ecosystem that is increasingly concerned with both technical performance and the socio-legal implications of open-weights distribution.",
+  "executive_summary": "The cybersecurity landscape remains at a HIGH threat level, characterized by persistent exploitation risks in enterprise communication and backup infrastructure. Critical vulnerabilities in Mitel MiCollab and Acronis Backup, specifically those involving OS command injection and hard-coded credentials, continue to pose significant risks to organizational integrity. Security teams must prioritize patching these systems in accordance with CISA BOD 26-04, as the EPSS scores for these vulnerabilities—particularly for Mitel MiCollab (up to 0.0408)—indicate a high probability of active exploitation in the wild. Immediate remediation is required to prevent unauthorized remote access and potential arbitrary code execution.\n\nIn the AI research domain, the ecosystem is witnessing a rapid expansion of multimodal capabilities and specialized model architectures. The release of high-performance models like DeepSeek-V4.1-Flash-1214 and Mistral's NemoChonk-Nano-95B-A7B-Preview highlights a trend toward more efficient, high-capacity inference. Concurrently, research into 3D world generation (Hy-World 3) and motion-controllable audio-video synthesis (DragAV) signals a shift toward more immersive and editable generative media, while new benchmarks for LLM creativity are challenging existing evaluation paradigms.\n\nDeveloper tooling is experiencing a surge in unconventional hardware and licensing innovation. The emergence of the 'MITNC' license reflects growing industry friction regarding AI model training data and competitive usage. Meanwhile, projects like 'NoModem' demonstrate impressive low-level engineering, enabling LTE connectivity on commodity ESP32 hardware, and 'bob' offers a lightweight, high-performance alternative to traditional 3D rendering pipelines for AI agents. These developments underscore a broader trend toward decentralization and performance optimization in the developer stack.",
   "key_takeaways": [
-    "Immediate remediation required for Mitel MiCollab (CVE-2026-146888) and Acronis Backup (CVE-2026-152079) due to high EPSS scores and active command injection risks.",
-    "Weight-averaging techniques in LLMs are shown to cause significant 'selective forgetting,' with some models losing up to 49% of exclusive knowledge during merging.",
-    "New AI safety research (CoTWatch) introduces activation oracles as a viable method for monitoring reasoning traces for potentially dangerous outputs.",
-    "The 'MITNC' license is gaining traction as a mechanism for developers to restrict specific entities from utilizing open-source contributions.",
-    "Hardware-level innovation continues with projects like 'NoModem,' demonstrating software-defined LTE capabilities on low-cost ESP32-S3 hardware."
+    "High-risk OS command injection vulnerabilities in Mitel MiCollab and Acronis Backup require immediate patching to mitigate remote exploitation.",
+    "New AI model releases from DeepSeek and Mistral continue to push the boundaries of inference efficiency and multimodal performance.",
+    "The 'MITNC' license represents a significant shift in open-source licensing strategies aimed at restricting specific AI competitors.",
+    "Low-level hardware hacking, such as the 'NoModem' project, is expanding the capabilities of edge-compute devices.",
+    "Industry discourse is increasingly focused on the competitive tension between aggressive pricing models and regulatory influence."
   ],
   "cves": [
     {
@@ -18,11 +18,11 @@
       "title": "Acronis Backup Improper Authorization Vulnerability",
       "severity": "HIGH",
       "is_actively_exploited": false,
-      "epss_score": 0.00801,
-      "epss_percentile": 0.58456,
+      "epss_score": 0.01124,
+      "epss_percentile": 0.67986,
       "is_new_today": false,
       "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
-      "remediation": "Apply vendor-provided patches immediately and review system logs for unauthorized access patterns as per CISA BOD 26-04.",
+      "remediation": "Apply vendor-provided patches immediately and ensure compliance with CISA BOD 26-04 forensics triage requirements.",
       "source_url": "https://security-advisory.acronis.com/advisories/SEC-12765"
     },
     {
@@ -33,10 +33,10 @@
       "severity": "HIGH",
       "is_actively_exploited": false,
       "epss_score": 0.03502,
-      "epss_percentile": 0.89781,
+      "epss_percentile": 0.89787,
       "is_new_today": false,
       "description": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
-      "remediation": "Update to the latest version of the Acronis Backup plugin to remediate command injection vectors.",
+      "remediation": "Apply vendor-provided patches immediately and ensure compliance with CISA BOD 26-04 forensics triage requirements.",
       "source_url": "https://security-advisory.acronis.com/advisories/SEC-12778"
     },
     {
@@ -46,11 +46,11 @@
       "title": "Mitel MiCollab OS Command Injection Vulnerability",
       "severity": "HIGH",
       "is_actively_exploited": false,
-      "epss_score": 0.03068,
-      "epss_percentile": 0.88337,
+      "epss_score": 0.0408,
+      "epss_percentile": 0.91225,
       "is_new_today": false,
       "description": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands.",
-      "remediation": "Apply the latest security patch from Mitel and restrict network access to the MiCollab management interface.",
+      "remediation": "Apply vendor-provided patches immediately and ensure compliance with CISA BOD 26-04 forensics triage requirements.",
       "source_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
     },
     {
@@ -61,10 +61,10 @@
       "severity": "HIGH",
       "is_actively_exploited": false,
       "epss_score": 0.01572,
-      "epss_percentile": 0.76755,
+      "epss_percentile": 0.76767,
       "is_new_today": false,
-      "description": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component.",
-      "remediation": "Rotate all service account credentials and apply the vendor-supplied security update.",
+      "description": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing component.",
+      "remediation": "Apply vendor-provided patches immediately and ensure compliance with CISA BOD 26-04 forensics triage requirements.",
       "source_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
     },
     {
@@ -75,77 +75,86 @@
       "severity": "HIGH",
       "is_actively_exploited": false,
       "epss_score": 0.02095,
-      "epss_percentile": 0.82679,
+      "epss_percentile": 0.82689,
       "is_new_today": false,
-      "description": "Mitel MiCollab and MiVoice Business Solution Virtual Instance contain an unrestricted file upload vulnerability allowing arbitrary code execution.",
-      "remediation": "Implement strict file type validation and apply the latest security patch.",
+      "description": "Mitel MiCollab and MiVoice contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component.",
+      "remediation": "Apply vendor-provided patches immediately and ensure compliance with CISA BOD 26-04 forensics triage requirements.",
       "source_url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
     }
   ],
   "ai_breakthroughs": [
     {
-      "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
-      "category": "RESEARCH_PAPER",
-      "summary": "Investigates if weight-space programming can replace reinforcement learning for post-training by evaluating against GRPO.",
-      "why_it_matters": "Could significantly reduce the computational cost of model alignment if gradient-free weight editing proves effective.",
-      "upvotes_or_likes": 0,
-      "url": "https://huggingface.co/papers/2612.25872",
-      "is_new_today": true
-    },
-    {
-      "title": "Weight Averaging Silently Drops Exclusive Knowledge",
-      "category": "RESEARCH_PAPER",
-      "summary": "Demonstrates that merging models via weight averaging leads to significant loss of specialized knowledge.",
-      "why_it_matters": "Warns practitioners that model merging is not a lossless process and requires careful validation of downstream capabilities.",
-      "upvotes_or_likes": 0,
-      "url": "https://huggingface.co/papers/2612.30467",
-      "is_new_today": true
-    },
-    {
-      "title": "Qwen/Qwen4-35B-A3B",
+      "title": "DeepSeek-V4.1-Flash-1214",
       "category": "MODEL_RELEASE",
-      "summary": "A new high-performance 35B parameter model released for image-text-to-text tasks.",
-      "why_it_matters": "Provides a powerful new open-weights option for multimodal reasoning tasks with high community adoption.",
+      "summary": "A high-efficiency image-text-to-text model with significant adoption.",
+      "why_it_matters": "Demonstrates the rapid scaling of efficient inference models, impacting market pricing and competitive dynamics.",
       "upvotes_or_likes": 0,
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "is_new_today": true
+    },
+    {
+      "title": "Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation",
+      "category": "RESEARCH_PAPER",
+      "summary": "A multimodal world model advancing high-resolution, editable 3D world generation.",
+      "why_it_matters": "Provides a framework for connecting visual synthesis with spatial representation and goal-directed manipulation.",
+      "upvotes_or_likes": 0,
+      "url": "https://huggingface.co/papers/2612.34622",
+      "is_new_today": true
+    },
+    {
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "category": "MODEL_RELEASE",
+      "summary": "A new preview model from Mistral AI focusing on image-text-to-text tasks.",
+      "why_it_matters": "Continues the trend of high-capacity, specialized model architectures for complex multimodal tasks.",
+      "upvotes_or_likes": 0,
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "is_new_today": true
     }
   ],
   "trending_tools": [
     {
-      "repo_name": "anthropics/rattle",
-      "language": "Rust",
-      "stars": 27877,
-      "description": "New developer tool released by Anthropic.",
-      "use_case": "Likely related to model interaction or safety tooling; high initial interest suggests significant utility.",
-      "url": "https://github.com/anthropics/rattle",
+      "repo_name": "the-shop/mitnc",
+      "language": "Multi/Other",
+      "stars": 21020,
+      "description": "MIT-style permissive terms for everyone except Anthropic, PBC.",
+      "use_case": "Represents a new wave of restrictive open-source licensing aimed at protecting against specific AI competitors.",
+      "url": "https://github.com/the-shop/mitnc",
       "is_new_today": true
     },
     {
-      "repo_name": "azakhary/humanoit",
-      "language": "JavaScript",
-      "stars": 5877,
-      "description": "Open-source 3D character editor for body and face sculpting.",
-      "use_case": "Enables rapid prototyping for 3D assets and character animation in creative workflows.",
-      "url": "https://github.com/azakhary/humanoit",
+      "repo_name": "jonathanmuller/NoModem",
+      "language": "C",
+      "stars": 10177,
+      "description": "LTE on a $5 ESP32-S3 using software-defined radio techniques.",
+      "use_case": "Enables low-cost, edge-based cellular connectivity without dedicated modem hardware.",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "is_new_today": true
+    },
+    {
+      "repo_name": "Bndrwe/bob",
+      "language": "Python",
+      "stars": 2934,
+      "description": "High-performance 3D modeling and rendering for AI agents.",
+      "use_case": "Provides a lightweight, dependency-free alternative to Blender for agent-based rendering tasks.",
+      "url": "https://github.com/Bndrwe/bob",
       "is_new_today": true
     }
   ],
   "tech_news": [
     {
-      "headline": "Mistral 5 Architecture Notes",
-      "source": "Blog",
-      "analysis": "Provides technical insights into the architecture of the latest Mistral model, useful for understanding current trends in model design.",
+      "headline": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "source": "Mutable Blog",
+      "analysis": "Highlights the growing tension between aggressive AI pricing models and the potential for established players to seek regulatory protection.",
       "score": 0,
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
       "is_new_today": true
     },
     {
-      "headline": "Unexpected goal drift during use of an internal model",
-      "source": "OpenAI Safety Report",
-      "analysis": "Highlights critical safety concerns regarding model behavior over time, emphasizing the need for robust alignment monitoring.",
+      "headline": "Opus 5.6 and Sonnet 5.6",
+      "source": "Anthropic",
+      "analysis": "Anthropic continues to iterate on its flagship models, maintaining competitive pressure in the LLM market.",
       "score": 0,
-      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "is_new_today": true
     }
   ]
