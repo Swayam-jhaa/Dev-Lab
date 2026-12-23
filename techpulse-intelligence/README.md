@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-22 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-23 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
-> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 3
+> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- High-risk OS command injection vulnerabilities in Mitel MiCollab and Acronis Backup require immediate patching to mitigate remote exploitation.
-- New AI model releases from DeepSeek and Mistral continue to push the boundaries of inference efficiency and multimodal performance.
-- The 'MITNC' license represents a significant shift in open-source licensing strategies aimed at restricting specific AI competitors.
+- Newly surfaced CVE-2026-138442 in ServiceNow AI Platform enables unauthenticated RCE via unsafe reflection, requiring urgent mitigation under CISA BOD 26-04.
+- High EPSS exploit probabilities in Mitel MiCollab (CVE-2026-146888, 90.7th percentile) and Acronis Backup (CVE-2026-152079, 89.7th percentile) highlight active attack surface risks for IT infrastructure.
+- State-of-the-art open multimodal models Qwen4-35B-A3B and DeepSeek-V4.1-Flash-1214 released today with high community engagement for production inference.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-22)](reports/2026/12/2026-12-22.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-23)](reports/2026/12/2026-12-23.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
