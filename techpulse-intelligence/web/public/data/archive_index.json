@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-24",
+    "threat_level": "HIGH",
+    "yesterday_threat_level": "HIGH",
+    "top_epss": 0.2641,
+    "summary": "The global cybersecurity threat landscape remains at a HIGH level today, unchanged from yesterday's baseline posture. Security teams must prioritize immediate remediation for unauthenticated remote co...",
+    "cves_count": 5,
+    "ai_count": 3,
+    "tools_count": 4,
+    "news_count": 3,
+    "json_path": "data/2026/12/2026-12-24.json",
+    "md_path": "reports/2026/12/2026-12-24.md"
+  },
+  {
     "date": "2026-12-23",
     "threat_level": "HIGH",
     "yesterday_threat_level": "HIGH",
