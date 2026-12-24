@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-23 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-24 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
-> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
+> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 3
 
 ### Highlights
-- Newly surfaced CVE-2026-138442 in ServiceNow AI Platform enables unauthenticated RCE via unsafe reflection, requiring urgent mitigation under CISA BOD 26-04.
-- High EPSS exploit probabilities in Mitel MiCollab (CVE-2026-146888, 90.7th percentile) and Acronis Backup (CVE-2026-152079, 89.7th percentile) highlight active attack surface risks for IT infrastructure.
-- State-of-the-art open multimodal models Qwen4-35B-A3B and DeepSeek-V4.1-Flash-1214 released today with high community engagement for production inference.
+- Six Apart Movable Type OS Command Injection (CVE-2026-125615) presents an urgent threat with an EPSS score of 26.41% (98th percentile), enabling unauthenticated RCE.
+- Quantum CatDV Server vulnerability CVE-2026-156441 allows unauthenticated remote attackers to create administrator accounts and gain full system access.
+- Mistral AI released mistralai/NemoChonk-Nano-95B-A7B-Preview, expanding open-weights multimodal vision-language offerings.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-23)](reports/2026/12/2026-12-23.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-24)](reports/2026/12/2026-12-24.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
