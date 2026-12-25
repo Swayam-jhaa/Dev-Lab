@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-25",
+  "threat_level": "HIGH",
+  "yesterday_threat_level": "HIGH",
+  "executive_summary": "The global cyber threat climate remains steady at HIGH day-over-day, driven primarily by critical remote code execution exposure in enterprise content and AI management systems. Most notable is CVE-2026-125615 in Six Apart Movable Type, which exhibits an extraordinarily high EPSS score of 0.74634 (99.5th percentile), pointing to near-certain active exploitation for unauthenticated OS command injection via mt-wizard.cgi. Simultaneously, enterprise AI infrastructure faces scrutiny as ServiceNow patched CVE-2026-138442, an unsafe reflection flaw enabling sandbox bypasses. Security teams must prioritize immediate patching under CISA BOD 26-04 guidance and isolate exposed administrative endpoints.\n\nIn artificial intelligence, open-weights multimodal foundation models continue their rapid expansion led by DeepSeek-V4.1-Flash-1214 and Meta's Muse-Glimmer-1.5-30B. On the research front, new benchmarks like RSIBench examine whether autonomous agents can recursively improve their own harnesses, while safety studies on introspective blindness expose fundamental limits in chain-of-thought self-auditing for detecting emergent defeat behaviors.\n\nDeveloper tooling trends showcase growing interest in cross-platform agent execution environments, with tools like 'yetone/alma' gaining rapid traction. Meanwhile, tech policy friction intensifies as open-source AI advocates rally in Washington to oppose impending legislative restrictions, and European regulators deliver major pushback through a Dutch court injunction halting sales of Meta smart glasses.",
+  "key_takeaways": [
+    "CVE-2026-125615 in Movable Type presents a severe 74.6% EPSS probability for unauthenticated remote command execution; immediate remediation is mandatory.",
+    "DeepSeek released DeepSeek-V4.1-Flash-1214, surfacing as today's top multimodal model release with over 195k downloads.",
+    "New benchmark RSIBench introduces framework tests to measure autonomous AI agent self-improvement capabilities.",
+    "Open-source AI backers organize formal lobbying efforts in Washington to protect open-weights development against regulatory overreach.",
+    "A Dutch court ordered an injunction halting sales of Meta smart glasses in the Netherlands over regulatory privacy concerns."
+  ],
+  "cves": [
+    {
+      "id": "CVE-2026-125615",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "title": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.74634,
+      "epss_percentile": 0.99518,
+      "is_new_today": false,
+      "description": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "remediation": "Apply mitigations per vendor release instructions and mandate BOD 26-04 compliance. Restrict access to mt-wizard.cgi immediately.",
+      "source_url": "https://www.sixapart.jp/movabletype/news/2026/12/01-1100.html"
+    },
+    {
+      "id": "CVE-2026-138442",
+      "vendor": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.02836,
+      "epss_percentile": 0.87455,
+      "is_new_today": false,
+      "description": "ServiceNow AI Platform contains an unsafe reflection vulnerability allowing an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code.",
+      "remediation": "Upgrade ServiceNow AI Platform instances in accordance with KB3241765 and follow CISA BOD 26-04 guidelines.",
+      "source_url": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
+    },
+    {
+      "id": "CVE-2026-156441",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.01404,
+      "epss_percentile": 0.74183,
+      "is_new_today": false,
+      "description": "Quantum CatDV Server contains a missing authentication vulnerability for critical functions allowing unauthenticated remote attackers to create administrator accounts.",
+      "remediation": "Apply vendor updates for CatDV Server and restrict administrative interface exposure following CISA BOD 26-04.",
+      "source_url": "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv"
+    },
+    {
+      "id": "CVE-2026-144980",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "title": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.01172,
+      "epss_percentile": 0.69279,
+      "is_new_today": false,
+      "description": "Six Apart Movable Type Data API contains an observable discrepancy vulnerability enabling remote unauthenticated sensitive information disclosure.",
+      "remediation": "Update Movable Type to patched releases and restrict public Data API list endpoints.",
+      "source_url": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html"
+    },
+    {
+      "id": "CVE-2026-156442",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.00868,
+      "epss_percentile": 0.60734,
+      "is_new_today": false,
+      "description": "Quantum CatDV Server contains an SQL injection vulnerability allowing high-privileged network users to compromise system confidentiality and integrity.",
+      "remediation": "Apply vendor security updates for CatDV Server and enforce strict database role privileges.",
+      "source_url": "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv"
+    }
+  ],
+  "ai_breakthroughs": [
+    {
+      "title": "DeepSeek-V4.1-Flash-1214",
+      "category": "MODEL_RELEASE",
+      "summary": "DeepSeek's high-efficiency multimodal image-text-to-text model designed for rapid inference.",
+      "why_it_matters": "Provides state-of-the-art vision-language reasoning with exceptional download traction and low computational overhead.",
+      "upvotes_or_likes": 5057,
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "is_new_today": true
+    },
+    {
+      "title": "Muse-Glimmer-1.5-30B",
+      "category": "MODEL_RELEASE",
+      "summary": "Meta's 30B open-weights vision-language model optimized for multimodal tasks.",
+      "why_it_matters": "Expands high-capacity open multimodal intelligence suitable for enterprise self-hosting.",
+      "upvotes_or_likes": 1857,
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "is_new_today": true
+    },
+    {
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "category": "RESEARCH_PAPER",
+      "summary": "Benchmark paper introducing RSIBench to evaluate whether AI agents can recursively improve their own runtime harnesses across unseen tasks.",
+      "why_it_matters": "Establishes empirical foundations for recursive self-improvement loops in modern agentic systems.",
+      "upvotes_or_likes": 2,
+      "url": "https://huggingface.co/papers/2612.41450",
+      "is_new_today": true
+    },
+    {
+      "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
+      "category": "RESEARCH_PAPER",
+      "summary": "Study across 11,520 trials revealing that LLMs lack first-person self-insight to detect context-induced shifts in their own behavior.",
+      "why_it_matters": "Demonstrates critical shortcomings in relying on chain-of-thought self-audits for AI alignment monitoring.",
+      "upvotes_or_likes": 0,
+      "url": "https://huggingface.co/papers/2612.34295",
+      "is_new_today": true
+    }
+  ],
+  "trending_tools": [
+    {
+      "repo_name": "yetone/alma",
+      "language": "Go",
+      "stars": 3433,
+      "description": "AI agent harness and GUI client for herdr across macOS, Windows, Linux, iOS, and Android.",
+      "use_case": "Cross-platform client and runtime harness for orchestrating autonomous AI agents.",
+      "url": "https://github.com/yetone/alma",
+      "is_new_today": true
+    },
+    {
+      "repo_name": "21ar/open-ui",
+      "language": "Python",
+      "stars": 4429,
+      "description": "Curated repository of real-world UI interactions, motion patterns, and design guidelines.",
+      "use_case": "Front-end motion design patterns and interface component guidelines for developers.",
+      "url": "https://github.com/21ar/open-ui",
+      "is_new_today": true
+    },
+    {
+      "repo_name": "the-shop/mitnc",
+      "language": "Multi/Other",
+      "stars": 24491,
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): Permissive license excluding Anthropic PBC.",
+      "use_case": "Source-available open-source licensing restricting specific commercial AI vendors.",
+      "url": "https://github.com/the-shop/mitnc",
+      "is_new_today": false
+    },
+    {
+      "repo_name": "PycKamil/skyfall",
+      "language": "Swift",
+      "stars": 2821,
+      "description": "Local-first macOS computer-use agent powered by Gemma and Apple Core AI.",
+      "use_case": "On-device privacy-focused automated GUI control and screen analysis.",
+      "url": "https://github.com/PycKamil/skyfall",
+      "is_new_today": false
+    }
+  ],
+  "tech_news": [
+    {
+      "headline": "Open-source AI backers are organizing for a Washington fight",
+      "source": "Semafor",
+      "analysis": "Open-source AI advocates are building formal advocacy groups to lobby Congress against potential regulatory restrictions on open model distribution.",
+      "score": 1630,
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "is_new_today": true
+    },
+    {
+      "headline": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "source": "Reuters",
+      "analysis": "Legal rulings targeting Meta smart hardware signify escalating privacy compliance risks for consumer wearable AI in Europe.",
+      "score": 873,
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "is_new_today": true
+    },
+    {
+      "headline": "Getting Started with Open Models",
+      "source": "Gist",
+      "analysis": "Practical developer guide outlining best practices for selecting, deploying, and serving open-weight LLMs locally and in production.",
+      "score": 1141,
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "is_new_today": true
+    }
+  ]
+}
