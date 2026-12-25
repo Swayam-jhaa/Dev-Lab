@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-24 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-25 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
-> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 3
+> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- Six Apart Movable Type OS Command Injection (CVE-2026-125615) presents an urgent threat with an EPSS score of 26.41% (98th percentile), enabling unauthenticated RCE.
-- Quantum CatDV Server vulnerability CVE-2026-156441 allows unauthenticated remote attackers to create administrator accounts and gain full system access.
-- Mistral AI released mistralai/NemoChonk-Nano-95B-A7B-Preview, expanding open-weights multimodal vision-language offerings.
+- CVE-2026-125615 in Movable Type presents a severe 74.6% EPSS probability for unauthenticated remote command execution; immediate remediation is mandatory.
+- DeepSeek released DeepSeek-V4.1-Flash-1214, surfacing as today's top multimodal model release with over 195k downloads.
+- New benchmark RSIBench introduces framework tests to measure autonomous AI agent self-improvement capabilities.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-24)](reports/2026/12/2026-12-24.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-25)](reports/2026/12/2026-12-25.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
