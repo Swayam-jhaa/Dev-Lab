@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-27",
+    "threat_level": "HIGH",
+    "yesterday_threat_level": "HIGH",
+    "top_epss": 0.8246,
+    "summary": "The overall cyber threat climate remains HIGH day-over-day, driven by high-risk vulnerabilities targeting enterprise platforms and AI software stacks. Most notably, CVE-2026-125615 in Six Apart Movabl...",
+    "cves_count": 5,
+    "ai_count": 4,
+    "tools_count": 3,
+    "news_count": 3,
+    "json_path": "data/2026/12/2026-12-27.json",
+    "md_path": "reports/2026/12/2026-12-27.md"
+  },
+  {
     "date": "2026-12-26",
     "threat_level": "HIGH",
     "yesterday_threat_level": "HIGH",
