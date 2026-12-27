@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-26 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-27 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
 > **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- NEW TODAY: DeepSeek-V4.1-Flash-1214 and Mistral AI's NemoChonk-Nano-95B-A7B-Preview head a major wave of open-weights vision-language model releases.
-- Critical OS command injection flaw in Six Apart Movable Type (CVE-2026-125615) shows a high EPSS exploit probability of 82.46%, demanding immediate patching.
-- ServiceNow AI Platform vulnerability CVE-2026-138442 presents high enterprise risk through unauthenticated script sandbox bypass and remote code execution.
+- High-risk OS Command Injection in Movable Type (CVE-2026-125615) poses an immediate threat with an 82.46% EPSS exploit probability.
+- ServiceNow AI Platform vulnerability (CVE-2026-138442) highlights growing security risks in enterprise AI integrations via unsafe reflection sandbox bypasses.
+- Epoch AI analysis demonstrates that open models runnable on consumer laptop hardware now lag frontier models by only 11 months (Newly Reported).
 
-👉 **[Read Full Daily Intelligence Report (2026-12-26)](reports/2026/12/2026-12-26.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-27)](reports/2026/12/2026-12-27.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
