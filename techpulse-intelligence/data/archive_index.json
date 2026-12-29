@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-29",
+    "threat_level": "HIGH",
+    "yesterday_threat_level": "HIGH",
+    "top_epss": 0.0303,
+    "summary": "The global cyber threat climate remains at a HIGH posture today, consistent with yesterday's baseline. Security teams face persistent risks from critical authentication bypasses and remote execution v...",
+    "cves_count": 5,
+    "ai_count": 4,
+    "tools_count": 3,
+    "news_count": 3,
+    "json_path": "data/2026/12/2026-12-29.json",
+    "md_path": "reports/2026/12/2026-12-29.md"
+  },
+  {
     "date": "2026-12-28",
     "threat_level": "HIGH",
     "yesterday_threat_level": "HIGH",

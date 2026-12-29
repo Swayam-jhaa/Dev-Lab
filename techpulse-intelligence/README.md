@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-28 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-29 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
 > **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- CRITICAL RISK: Six Apart Movable Type CVE-2026-125615 exhibits a massive 82.46% EPSS score, allowing unauthenticated remote command execution via mt-wizard.cgi.
-- NEW MODEL DROP: Mistral AI released NemoChonk-Nano-95B-A7B-Preview alongside zai-org's GLM-5.4 text-generation model.
-- REASONING EFFICIENCY: Basil 1B introduces a resource-efficient reasoning diffusion language model architecture trained in under 1,500 GPU-hours.
+- NEW TODAY: SonicWall SMA1000 REST API authentication bypass (CVE-2026-152654) puts underlying OS access at risk if SSH is accessible.
+- NEW TODAY: Six Apart Movable Type vulnerability (CVE-2026-139968, EPSS 2.23%) enables unauthenticated remote Perl code execution.
+- NEW TODAY: Ansible Galaxy official registry compromise raises immediate supply chain verification requirements for infrastructure playbooks.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-28)](reports/2026/12/2026-12-28.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-29)](reports/2026/12/2026-12-29.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
