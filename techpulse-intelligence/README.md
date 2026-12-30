@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-29 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-30 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
 > **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- NEW TODAY: SonicWall SMA1000 REST API authentication bypass (CVE-2026-152654) puts underlying OS access at risk if SSH is accessible.
-- NEW TODAY: Six Apart Movable Type vulnerability (CVE-2026-139968, EPSS 2.23%) enables unauthenticated remote Perl code execution.
-- NEW TODAY: Ansible Galaxy official registry compromise raises immediate supply chain verification requirements for infrastructure playbooks.
+- High-risk GLPI flaw (CVE-2020-15175) reaches an EPSS score of 69.86% (99.4th percentile), requiring immediate patching to prevent administrative credential theft.
+- A newly disclosed 26-year-old privilege escalation bug in glibc allows unauthenticated local root access across Linux deployments.
+- Open-weights frontier models advance with the release of zai-org/GLM-5.4 and FermionResearch/Neutrino-2.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-29)](reports/2026/12/2026-12-29.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-30)](reports/2026/12/2026-12-30.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
