@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-30 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2026-12-31 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
-> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
+> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 2
 
 ### Highlights
-- High-risk GLPI flaw (CVE-2020-15175) reaches an EPSS score of 69.86% (99.4th percentile), requiring immediate patching to prevent administrative credential theft.
-- A newly disclosed 26-year-old privilege escalation bug in glibc allows unauthenticated local root access across Linux deployments.
-- Open-weights frontier models advance with the release of zai-org/GLM-5.4 and FermionResearch/Neutrino-2.
+- Critical chainable vulnerabilities in Trellix HX Console (CVE-2026-107101, 107105, 13403) require immediate remediation to prevent remote code execution.
+- VMware vCenter administrators must patch CVE-2026-149566 to mitigate OS command injection risks in the sendmail workflow.
+- New research in 'SessionFarmer' provides a scalable framework for converting noisy 'vibe coding' logs into reproducible SWE benchmarks.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-30)](reports/2026/12/2026-12-30.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2026-12-31)](reports/2026/12/2026-12-31.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
