@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2026-12-31 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2027-01-01 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
-> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 2
+> **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- Critical chainable vulnerabilities in Trellix HX Console (CVE-2026-107101, 107105, 13403) require immediate remediation to prevent remote code execution.
-- VMware vCenter administrators must patch CVE-2026-149566 to mitigate OS command injection risks in the sendmail workflow.
-- New research in 'SessionFarmer' provides a scalable framework for converting noisy 'vibe coding' logs into reproducible SWE benchmarks.
+- NEW: HaloPSA authentication bypass (CVE-2026-160777) allows unauthenticated SQL execution and admin account creation via /api/Tickets.
+- Broadcom VMware vCenter command injection (CVE-2026-149566) poses the highest quantitative risk today with an EPSS score of 2.21% (83.7th percentile).
+- River-1-Base debuts as a major open-weight foundation model milestone boasting 2.66 trillion parameters.
 
-👉 **[Read Full Daily Intelligence Report (2026-12-31)](reports/2026/12/2026-12-31.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2027-01-01)](reports/2027/01/2027-01-01.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---
