@@ -1,0 +1,195 @@
+{
+  "date": "2027-01-01",
+  "threat_level": "HIGH",
+  "yesterday_threat_level": "HIGH",
+  "executive_summary": "The global cyber threat climate remains at HIGH today, holding steady with yesterday's elevated risk baseline. Security operation centers must address critical infrastructure vulnerabilities, notably the newly surfaced HaloPSA authentication bypass (CVE-2026-160777, EPSS 1.45%) allowing unauthenticated attacker-controlled SQL execution to hijack administrator accounts. Additionally, attention must remain focused on Broadcom VMware vCenter OS command injection risks (CVE-2026-149566, EPSS 2.21%) and chained Trellix HX Console vulnerabilities (CVE-2026-107105, CVE-2026-13403, CVE-2026-107101) allowing remote access and arbitrary file uploads. Immediate adherence to CISA BOD 26-04 mitigation directives is strongly recommended.\n\nArtificial intelligence research and open-source models saw significant momentum with the announcement of River-1-Base, a massive 2.66T-parameter open-weight model. Open-weight releases also delivered practical efficient models like TelegramMessenger's TinyASR and OpenBMB's MiniCPM-o-5_5. On the research front, paper highlights include RoboITT, which introduces proactive/reactive failure replay methods for Vision-Language-Action (VLA) robotics policies, and HiBlock, demonstrating dynamic block-size generation policies for diffusion LLMs.\n\nDeveloper tooling trends highlight high interest in native mobile execution layers, led by Rust project zhinea/tinydroid (running Android in 50MB RAM without a VM) and PocketNT (user-mode NT kernel on Android). Meanwhile, community software engineering discussions are dominated by privacy concerns after reports surfaced that Codex Desktop transmits raw Git diffs over telemetry pipelines even when analytics are explicitly disabled.",
+  "key_takeaways": [
+    "NEW: HaloPSA authentication bypass (CVE-2026-160777) allows unauthenticated SQL execution and admin account creation via /api/Tickets.",
+    "Broadcom VMware vCenter command injection (CVE-2026-149566) poses the highest quantitative risk today with an EPSS score of 2.21% (83.7th percentile).",
+    "River-1-Base debuts as a major open-weight foundation model milestone boasting 2.66 trillion parameters.",
+    "Rust tool zhinea/tinydroid trends with over 4,800 stars for emulating Android within 50 MB RAM without a virtual machine.",
+    "Privacy alert issued for Codex Desktop following revelations of unconsented raw Git diff transmission to analytics servers."
+  ],
+  "cves": [
+    {
+      "id": "CVE-2026-160777",
+      "vendor": "Halo Service Solutions",
+      "product": "HaloPSA",
+      "title": "HaloPSA Authentication Bypass via Alternate Path",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.01446,
+      "epss_percentile": 0.74947,
+      "is_new_today": true,
+      "description": "HaloPSA contains an authentication bypass vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access ticket-import functionality and execute arbitrary attacker-controlled SQL operations as the database login.",
+      "remediation": "Apply vendor mitigations immediately and follow CISA BOD 26-04 guidance for cloud services or disconnected management endpoints.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777"
+    },
+    {
+      "id": "CVE-2026-149566",
+      "vendor": "Broadcom",
+      "product": "VMware vCenter",
+      "title": "VMware vCenter OS Command Injection",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.02206,
+      "epss_percentile": 0.83692,
+      "is_new_today": false,
+      "description": "Contains an OS command injection vulnerability in the sendmail workflow allowing an authenticated administrator with network access to execute arbitrary OS commands.",
+      "remediation": "Apply Broadcom security updates per advisory recommendations and comply with CISA BOD 26-04 timeline directives.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566"
+    },
+    {
+      "id": "CVE-2026-13403",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "title": "Trellix HX Console SSRF Vulnerability",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.0167,
+      "epss_percentile": 0.78287,
+      "is_new_today": false,
+      "description": "Server-side request forgery vulnerability in an unauthenticated PDF generation endpoint allowing arbitrary command execution when chained with CVE-2026-107101 and CVE-2026-107105.",
+      "remediation": "Update Trellix HX Console appliances to fixed firmware versions immediately.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403"
+    },
+    {
+      "id": "CVE-2026-107105",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "title": "Trellix HX Console Authentication Bypass",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.01399,
+      "epss_percentile": 0.74177,
+      "is_new_today": false,
+      "description": "Allows an unauthenticated remote attacker to bypass authorization controls and upload arbitrary files to the security-content update directory.",
+      "remediation": "Apply official vendor security updates across affected appliances.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105"
+    },
+    {
+      "id": "CVE-2026-107101",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "title": "Trellix HX Console Host Header Auth Bypass",
+      "severity": "HIGH",
+      "is_actively_exploited": false,
+      "epss_score": 0.01346,
+      "epss_percentile": 0.73158,
+      "is_new_today": false,
+      "description": "Improper Host header validation allows an unauthenticated remote attacker to spoof headers and bypass authentication controls.",
+      "remediation": "Patch Trellix HX Console instances according to vendor security bulletins.",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101"
+    }
+  ],
+  "ai_breakthroughs": [
+    {
+      "title": "RoboITT: Learning from Replayed Robot Failures",
+      "category": "RESEARCH_PAPER",
+      "summary": "Introduces a post-training framework for Vision-Language-Action policies that replays failed robot trials to teach proactive prevention and reactive recovery.",
+      "why_it_matters": "Enables embodied AI systems and robotic agents to learn robust error recovery strategies directly from failure state replays.",
+      "upvotes_or_likes": 18,
+      "url": "https://huggingface.co/papers/2612.51119",
+      "is_new_today": true
+    },
+    {
+      "title": "TelegramMessenger/TinyASR",
+      "category": "MODEL_RELEASE",
+      "summary": "Ultra-lightweight automatic speech recognition model optimized for edge deployments.",
+      "why_it_matters": "Provides high-speed local speech-to-text processing for resource-constrained client devices.",
+      "upvotes_or_likes": 3937,
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "is_new_today": true
+    },
+    {
+      "title": "openbmb/MiniCPM-o-5_5",
+      "category": "MODEL_RELEASE",
+      "summary": "An any-to-any multimodal model engineered for end-to-end processing across audio, vision, and text domains.",
+      "why_it_matters": "Expands open multimodal capabilities for real-time interactive applications.",
+      "upvotes_or_likes": 997,
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "is_new_today": true
+    },
+    {
+      "title": "HiBlock: Hierarchical Block-Size Policy for Diffusion LLMs",
+      "category": "RESEARCH_PAPER",
+      "summary": "Proposes dynamic block size generation strategies for cross-domain generalization in diffusion large language models.",
+      "why_it_matters": "Improves decoding efficiency and domain adaptability in non-autoregressive diffusion LLM architectures.",
+      "upvotes_or_likes": 1,
+      "url": "https://huggingface.co/papers/2612.47860",
+      "is_new_today": true
+    }
+  ],
+  "trending_tools": [
+    {
+      "repo_name": "zhinea/tinydroid",
+      "language": "Rust",
+      "stars": 4875,
+      "description": "An entire Android emulator running within 50 MB of RAM without a virtual machine.",
+      "use_case": "Lightweight client-side Android containerization across Windows, Linux, and web browsers.",
+      "url": "https://github.com/zhinea/tinydroid",
+      "is_new_today": true
+    },
+    {
+      "repo_name": "everettjf/PocketNT",
+      "language": "C++",
+      "stars": 4856,
+      "description": "User-mode NT kernel enabling native ARM64 and translated x86/x64 Windows application execution on Android.",
+      "use_case": "Cross-architecture Windows application emulation directly inside Android environments.",
+      "url": "https://github.com/everettjf/PocketNT",
+      "is_new_today": false
+    },
+    {
+      "repo_name": "DeadInternetStudios/wet-pixels",
+      "language": "Python",
+      "stars": 4662,
+      "description": "Pixel art automation engine with dynamic 3D lighting and weather capabilities for Godot.",
+      "use_case": "AI-assisted dynamic asset generation and lighting for 2D game developers.",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "is_new_today": false
+    },
+    {
+      "repo_name": "NarYuki/Droidmony",
+      "language": "Kotlin",
+      "stars": 3500,
+      "description": "HarmonyOS compatibility layer running as a standard unrooted app on ARM64 Android devices.",
+      "use_case": "Enables non-intrusive HarmonyOS software execution on standard Android handsets.",
+      "url": "https://github.com/NarYuki/Droidmony",
+      "is_new_today": true
+    }
+  ],
+  "tech_news": [
+    {
+      "headline": "River-1-Base: 2.66T-parameter open-weight model",
+      "source": "Tech Release",
+      "analysis": "Pushes open-weights scaling limits, providing research teams access to multi-trillion parameter model dynamics.",
+      "score": 911,
+      "url": "https://river.ai/river-1-base",
+      "is_new_today": true
+    },
+    {
+      "headline": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "source": "Hacker News",
+      "analysis": "Signals automated compliance enforcement shifts in modern commercial AI developer tooling.",
+      "score": 708,
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "is_new_today": true
+    },
+    {
+      "headline": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "source": "GitHub Issues",
+      "analysis": "Highlights severe telemetry compliance failures where sensitive source code diffs bypass explicit privacy toggles.",
+      "score": 540,
+      "url": "https://github.com/openai/codex/issues/71902",
+      "is_new_today": true
+    },
+    {
+      "headline": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "source": "Community Blog",
+      "analysis": "Represents a decentralized peer-to-peer approach to digital library preservation and censorship resistance.",
+      "score": 681,
+      "url": "https://thelastshelf.org/",
+      "is_new_today": true
+    }
+  ]
+}
