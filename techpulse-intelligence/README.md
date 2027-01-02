@@ -20,16 +20,16 @@ The intelligence is analyzed with **Google Gemini 2.5 Flash**, formatted into st
 ---
 
 <!-- LATEST_INTEL_START -->
-## 🚨 Latest Intelligence: 2027-01-01 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
+## 🚨 Latest Intelligence: 2027-01-02 ![Threat](https://img.shields.io/badge/THREAT-HIGH-orange?style=flat-square) [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=flat-square&logo=rss)](data/rss.xml)
 
 > **Threat Assessment**: HIGH | **Active CVEs**: 5 | **AI Breakthroughs**: 4
 
 ### Highlights
-- NEW: HaloPSA authentication bypass (CVE-2026-160777) allows unauthenticated SQL execution and admin account creation via /api/Tickets.
-- Broadcom VMware vCenter command injection (CVE-2026-149566) poses the highest quantitative risk today with an EPSS score of 2.21% (83.7th percentile).
-- River-1-Base debuts as a major open-weight foundation model milestone boasting 2.66 trillion parameters.
+- Newly Released Open-Weights Models: Qwen launched Qwen4-35B-A3B while sand-ai released MAGI-2, expanding open capabilities in multimodal vision-text and text-to-video domains.
+- Autonomous Agent Honeypots: Newly surfaced project Trapman (colombo-77/Trapman) introduces an endless labyrinth defense mechanism specifically targeting autonomous AI attack agents.
+- Critical PSA & Virtualization Risks: HaloPSA (CVE-2026-160777, EPSS 8.55%) and VMware vCenter (CVE-2026-149566) require immediate remediation to prevent database compromise and OS command execution.
 
-👉 **[Read Full Daily Intelligence Report (2027-01-01)](reports/2027/01/2027-01-01.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
+👉 **[Read Full Daily Intelligence Report (2027-01-02)](reports/2027/01/2027-01-02.md)** | 📡 **[Subscribe to RSS Feed](data/rss.xml)**
 <!-- LATEST_INTEL_END -->
 
 ---

@@ -1,5 +1,18 @@
 [
   {
+    "date": "2027-01-02",
+    "threat_level": "HIGH",
+    "yesterday_threat_level": "HIGH",
+    "top_epss": 0.0855,
+    "summary": "The global enterprise cyber threat climate remains at HIGH day-over-day, driven by high-consequence vulnerabilities exposing operational management systems and endpoint security consoles to remote att...",
+    "cves_count": 5,
+    "ai_count": 4,
+    "tools_count": 4,
+    "news_count": 3,
+    "json_path": "data/2027/01/2027-01-02.json",
+    "md_path": "reports/2027/01/2027-01-02.md"
+  },
+  {
     "date": "2027-01-01",
     "threat_level": "HIGH",
     "yesterday_threat_level": "HIGH",
